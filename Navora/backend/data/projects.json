@@ -1,0 +1,365 @@
+[
+  {
+    "id": 1,
+    "userId": 4,
+    "name": "Route Optimizer",
+    "goal": "Find a faster routing algorithm from scratch",
+    "domain": "Search / Planning",
+    "start": "Blank Algorithm",
+    "stop": "Manual stop",
+    "intensity": "Balanced",
+    "status": "working",
+    "iterations": 117516,
+    "bestScore": 0.9999,
+    "candidates": [
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:28:53.991Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:29:21.061Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:29:30.061Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:29:48.063Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:30:15.062Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:30:42.062Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:30:51.062Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:31:09.062Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:31:54.064Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:32:21.063Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:32:39.063Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:32:48.064Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:33:06.064Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:33:15.064Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:33:24.064Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:33:33.064Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:33:42.064Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:34:00.064Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:34:09.064Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:34:36.065Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:34:45.065Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:35:03.065Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:35:21.065Z",
+        "note": "promoted candidate"
+      },
+      {
+        "id": "v25",
+        "score": 0.9999,
+        "created": "2026-05-28T21:35:39.066Z",
+        "note": "promoted candidate"
+      }
+    ],
+    "events": [
+      {
+        "t": "2026-05-28T21:29:48.063Z",
+        "type": "advance",
+        "message": "Advanced 169 iterations"
+      },
+      {
+        "t": "2026-05-28T21:29:57.061Z",
+        "type": "advance",
+        "message": "Advanced 99 iterations"
+      },
+      {
+        "t": "2026-05-28T21:30:06.061Z",
+        "type": "advance",
+        "message": "Advanced 170 iterations"
+      },
+      {
+        "t": "2026-05-28T21:30:15.062Z",
+        "type": "advance",
+        "message": "Advanced 172 iterations"
+      },
+      {
+        "t": "2026-05-28T21:30:24.061Z",
+        "type": "advance",
+        "message": "Advanced 152 iterations"
+      },
+      {
+        "t": "2026-05-28T21:30:33.135Z",
+        "type": "advance",
+        "message": "Advanced 139 iterations"
+      },
+      {
+        "t": "2026-05-28T21:30:42.062Z",
+        "type": "advance",
+        "message": "Advanced 134 iterations"
+      },
+      {
+        "t": "2026-05-28T21:30:51.062Z",
+        "type": "advance",
+        "message": "Advanced 129 iterations"
+      },
+      {
+        "t": "2026-05-28T21:31:00.062Z",
+        "type": "advance",
+        "message": "Advanced 151 iterations"
+      },
+      {
+        "t": "2026-05-28T21:31:09.062Z",
+        "type": "advance",
+        "message": "Advanced 154 iterations"
+      },
+      {
+        "t": "2026-05-28T21:31:18.062Z",
+        "type": "advance",
+        "message": "Advanced 93 iterations"
+      },
+      {
+        "t": "2026-05-28T21:31:27.063Z",
+        "type": "advance",
+        "message": "Advanced 96 iterations"
+      },
+      {
+        "t": "2026-05-28T21:31:36.062Z",
+        "type": "advance",
+        "message": "Advanced 106 iterations"
+      },
+      {
+        "t": "2026-05-28T21:31:45.063Z",
+        "type": "advance",
+        "message": "Advanced 121 iterations"
+      },
+      {
+        "t": "2026-05-28T21:31:54.064Z",
+        "type": "advance",
+        "message": "Advanced 130 iterations"
+      },
+      {
+        "t": "2026-05-28T21:32:03.063Z",
+        "type": "advance",
+        "message": "Advanced 117 iterations"
+      },
+      {
+        "t": "2026-05-28T21:32:12.063Z",
+        "type": "advance",
+        "message": "Advanced 91 iterations"
+      },
+      {
+        "t": "2026-05-28T21:32:21.063Z",
+        "type": "advance",
+        "message": "Advanced 153 iterations"
+      },
+      {
+        "t": "2026-05-28T21:32:30.063Z",
+        "type": "advance",
+        "message": "Advanced 131 iterations"
+      },
+      {
+        "t": "2026-05-28T21:32:39.063Z",
+        "type": "advance",
+        "message": "Advanced 152 iterations"
+      },
+      {
+        "t": "2026-05-28T21:32:48.064Z",
+        "type": "advance",
+        "message": "Advanced 95 iterations"
+      },
+      {
+        "t": "2026-05-28T21:32:57.064Z",
+        "type": "advance",
+        "message": "Advanced 134 iterations"
+      },
+      {
+        "t": "2026-05-28T21:33:06.064Z",
+        "type": "advance",
+        "message": "Advanced 123 iterations"
+      },
+      {
+        "t": "2026-05-28T21:33:15.064Z",
+        "type": "advance",
+        "message": "Advanced 171 iterations"
+      },
+      {
+        "t": "2026-05-28T21:33:24.064Z",
+        "type": "advance",
+        "message": "Advanced 174 iterations"
+      },
+      {
+        "t": "2026-05-28T21:33:33.064Z",
+        "type": "advance",
+        "message": "Advanced 94 iterations"
+      },
+      {
+        "t": "2026-05-28T21:33:42.064Z",
+        "type": "advance",
+        "message": "Advanced 131 iterations"
+      },
+      {
+        "t": "2026-05-28T21:33:51.064Z",
+        "type": "advance",
+        "message": "Advanced 171 iterations"
+      },
+      {
+        "t": "2026-05-28T21:34:00.064Z",
+        "type": "advance",
+        "message": "Advanced 173 iterations"
+      },
+      {
+        "t": "2026-05-28T21:34:09.064Z",
+        "type": "advance",
+        "message": "Advanced 177 iterations"
+      },
+      {
+        "t": "2026-05-28T21:34:18.064Z",
+        "type": "advance",
+        "message": "Advanced 177 iterations"
+      },
+      {
+        "t": "2026-05-28T21:34:27.064Z",
+        "type": "advance",
+        "message": "Advanced 172 iterations"
+      },
+      {
+        "t": "2026-05-28T21:34:36.065Z",
+        "type": "advance",
+        "message": "Advanced 104 iterations"
+      },
+      {
+        "t": "2026-05-28T21:34:45.065Z",
+        "type": "advance",
+        "message": "Advanced 98 iterations"
+      },
+      {
+        "t": "2026-05-28T21:34:54.065Z",
+        "type": "advance",
+        "message": "Advanced 145 iterations"
+      },
+      {
+        "t": "2026-05-28T21:35:03.065Z",
+        "type": "advance",
+        "message": "Advanced 178 iterations"
+      },
+      {
+        "t": "2026-05-28T21:35:12.065Z",
+        "type": "advance",
+        "message": "Advanced 146 iterations"
+      },
+      {
+        "t": "2026-05-28T21:35:21.065Z",
+        "type": "advance",
+        "message": "Advanced 168 iterations"
+      },
+      {
+        "t": "2026-05-28T21:35:30.065Z",
+        "type": "advance",
+        "message": "Advanced 98 iterations"
+      },
+      {
+        "t": "2026-05-28T21:35:39.066Z",
+        "type": "advance",
+        "message": "Advanced 97 iterations"
+      }
+    ],
+    "created": "2026-05-25T10:16:19.256Z",
+    "updated": "2026-05-28T21:35:39.066Z"
+  }
+]

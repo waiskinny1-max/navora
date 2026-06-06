@@ -1,0 +1,183 @@
+{
+  "artifact": "eaf_v2_5_counterforge",
+  "base": "eaf_v2_4_memoryforge.zip",
+  "files": [
+    {
+      "bytes": 37,
+      "path": ".pytest_cache/.gitignore",
+      "sha256": "3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd"
+    },
+    {
+      "bytes": 191,
+      "path": ".pytest_cache/CACHEDIR.TAG",
+      "sha256": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4"
+    },
+    {
+      "bytes": 302,
+      "path": ".pytest_cache/README.md",
+      "sha256": "73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad"
+    },
+    {
+      "bytes": 782,
+      "path": ".pytest_cache/v/cache/nodeids",
+      "sha256": "4e513b4f2504c0b869cfc1df0a60c76c9bb4eee2b9d6d787aa40030c4144103f"
+    },
+    {
+      "bytes": 988,
+      "path": "CHANGELOG_V2_2.md",
+      "sha256": "d8a42aaec63b2f1808e52136896367b35284f1bafff88574a12c3de8253ef9fd"
+    },
+    {
+      "bytes": 1483,
+      "path": "CHANGELOG_V2_3.md",
+      "sha256": "9f3c7177c4d9fd5e0fd05c14f92bf2fe4c596178bc7a1519583ac9e9d5b9cb93"
+    },
+    {
+      "bytes": 1585,
+      "path": "CHANGELOG_V2_4.md",
+      "sha256": "96ca60d20bde1f81cc80598f4ef6e09f0e3551f02e8570cad02319a583a91e19"
+    },
+    {
+      "bytes": 1272,
+      "path": "CHANGELOG_V2_5.md",
+      "sha256": "eda378fecac61dcad2941f19a721d46cb4851533cd033e8f69092cbf5fcd9409"
+    },
+    {
+      "bytes": 1254,
+      "path": "MIGRATION_NOTES.md",
+      "sha256": "6909cae63951e16799c32adbc80fcf262822d2e3ad2a489d99713dc507a02833"
+    },
+    {
+      "bytes": 1471,
+      "path": "README_SYNC_SAFE.md",
+      "sha256": "0ddc980edac4d2f6a8c6cc031db9204db58c7c9f3f51c8174a77c87735809b62"
+    },
+    {
+      "bytes": 880,
+      "path": "ROADMAP_NEXT.md",
+      "sha256": "08bf9f4fd84a7197ca6165dcd522e58d0f491171ff6cf6f7ef445da6002910ef"
+    },
+    {
+      "bytes": 283,
+      "path": "eaf/__init__.py",
+      "sha256": "65f248506477e66159195a8f92b250670aac1c8ee4c4fca94ef5bbe0dea81726"
+    },
+    {
+      "bytes": 153,
+      "path": "eaf/api/__init__.py",
+      "sha256": "1eb0e918a27c14cb0290df29b058d6dc8b00ad6c5bae9fe19f086b0071c0456f"
+    },
+    {
+      "bytes": 6556,
+      "path": "eaf/api/public.py",
+      "sha256": "55f9894381f7e6d14cd7f280111d526b0cd54eff34bdd4caedad48eeee4c8165"
+    },
+    {
+      "bytes": 0,
+      "path": "eaf/benchmarks/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 872,
+      "path": "eaf/benchmarks/runner.py",
+      "sha256": "10da4891f55cc6fad0c6f55d6bf47058c5259fd0e362bcc14ad1c9c33ad23f81"
+    },
+    {
+      "bytes": 13099,
+      "path": "eaf/benchmarks/suite.py",
+      "sha256": "771b758bab5ba1b00bb99962cc7c6c571f3bdb7d09fa24ce4db25241746e96ac"
+    },
+    {
+      "bytes": 393,
+      "path": "eaf/core/__init__.py",
+      "sha256": "336d4116ea251c28390323d0abad41d59d5ffcad899354380cab047067e23c57"
+    },
+    {
+      "bytes": 1290,
+      "path": "eaf/core/cache.py",
+      "sha256": "e9353fc6d7b81002fcf6fbb9e6127c042e3980893c479ce4e6884a06c1247bed"
+    },
+    {
+      "bytes": 3261,
+      "path": "eaf/core/config.py",
+      "sha256": "a2d3565b0d350abc295ee29bf9418df92cf2188680eadbc153cc554fab6dc26c"
+    },
+    {
+      "bytes": 6948,
+      "path": "eaf/core/domain.py",
+      "sha256": "47b5af75ab006626d016622b493a703081a03be16cc97570fee940d06b85659c"
+    },
+    {
+      "bytes": 28529,
+      "path": "eaf/core/engine.py",
+      "sha256": "33a2fa744fd1c9fa09741f4bbe17ec9252a727b9250e52e543a0d2fdd7c018b4"
+    },
+    {
+      "bytes": 11976,
+      "path": "eaf/core/evaluator.py",
+      "sha256": "33cadd491e88b7d7328931b2783f0af1d7859a9691d3c4d2d66d89ac7df71824"
+    },
+    {
+      "bytes": 3185,
+      "path": "eaf/core/metrics.py",
+      "sha256": "6950fcab39e29276a1011a7a19c5a943e787ba940525ac0450670bc2313016b5"
+    },
+    {
+      "bytes": 400,
+      "path": "eaf/core/operator.py",
+      "sha256": "18daec98cda3cef90245c0b6b67b4b776c8f99f0c5a661be7bf192d512d914b3"
+    },
+    {
+      "bytes": 136,
+      "path": "eaf/memory/__init__.py",
+      "sha256": "cd1a0906af9d99fadda5d546617788f901703b670f59e8d3855740ff0984a2b3"
+    },
+    {
+      "bytes": 9757,
+      "path": "eaf/memory/store.py",
+      "sha256": "f87c01f7ff6828c798a7cac33718355b135c02b56e3c0cc071d010f310134ae0"
+    },
+    {
+      "bytes": 731,
+      "path": "examples/arithmetic_target.py",
+      "sha256": "d49e960e333a029a783cab5105021a995316a7084ea4f1bb3feb212620fa43e2"
+    },
+    {
+      "bytes": 605043,
+      "path": "legacy/forge_o1_9_0_power_baseline_do_not_overwrite.py",
+      "sha256": "9295143532cff280041eb5d093a00e6bc624a5ecb8fc8094600fadd3ea4fc84b"
+    },
+    {
+      "bytes": 248,
+      "path": "pyproject.toml",
+      "sha256": "620bc96df23f12828e6117cdfadbce80e08889dc0ce66986672cd69469806c28"
+    },
+    {
+      "bytes": 167,
+      "path": "tests/test_counterforge.py",
+      "sha256": "1937c1d462e18e3b88d6e094114a1f9c1a20070df514edb0326e6c23da9aaed5"
+    },
+    {
+      "bytes": 1097,
+      "path": "tests/test_fastforge.py",
+      "sha256": "e0da6158cdd1f459c231069c5b2d009539ef6b740cfcb79ada2664f5c75ff043"
+    },
+    {
+      "bytes": 208,
+      "path": "tests/test_memoryforge.py",
+      "sha256": "ca3b90f3b9cf29aec71234c92077931bf6da60cc1fd64f80ad32f7f67baa277e"
+    },
+    {
+      "bytes": 689,
+      "path": "tests/test_smoke.py",
+      "sha256": "a578c563ab8d4722850d45a01fbf551372a275a6daa787a3dc30fa635740993e"
+    },
+    {
+      "bytes": 811,
+      "path": "tests/test_strategicforge.py",
+      "sha256": "9747c90c6c2b6bfb7388679f18ae0bca875a73391b165c526e76cb4e01046794"
+    }
+  ],
+  "sync_safety": "new versioned folder; does not overwrite desynced rescue artifacts",
+  "version": "eaf-v2.5-counterforge"
+}

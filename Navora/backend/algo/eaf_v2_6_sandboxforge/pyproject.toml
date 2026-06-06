@@ -1,0 +1,10 @@
+[project]
+name = "eaf-syncsafe-core"
+version = "2.6.0"
+description = "SandboxForge modular core for Evolving Algorithm Forge / Navora engine"
+requires-python = ">=3.10"
+authors = [{name = "EAF"}]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

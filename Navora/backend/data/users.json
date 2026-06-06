@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "username": "alice",
+    "email": "alice@test.com",
+    "password": "$2b$10$s2q1c1/ZMrRa6k7hpI0Wyez7/4gCBbYbUNMDvoFzxlBeFRe.8zXsm"
+  },
+  {
+    "id": 2,
+    "username": "dev",
+    "email": "dev@navora.io",
+    "password": "$2b$10$Occ/C3QdL5lk.AK4HpakSelvxl9O9EzZpNngs82wufs7QEUiTtdMi"
+  },
+  {
+    "id": 3,
+    "username": "testuser",
+    "email": "test@test.com",
+    "password": "$2b$12$UbgU7ZOshJAgQdmRo3gCVOxq807JvBQm.v9sVtSxehtz.ET4kiRBG",
+    "created": "2026-05-24T18:19:44.347Z"
+  },
+  {
+    "id": 4,
+    "username": "kzizi",
+    "email": "kzizi.xs@icloud.com",
+    "password": "$2b$12$qKMiC38rpSaNY23WQK.DWu1L1EjTH6F9aeaVEduWEzW/IAXIXp.iG",
+    "created": "2026-05-24T20:09:50.549Z"
+  },
+  {
+    "id": 5,
+    "username": "loopfix",
+    "email": "loopfix@test.com",
+    "password": "$2b$12$GIfpDDUkYMQc2UZfzoXJQOY6qWLvrt5mBnldDzGbWBqkwmPx4Gyna",
+    "created": "2026-05-24T20:11:41.676Z"
+  },
+  {
+    "id": 6,
+    "username": "test-verify",
+    "email": "verify@test.com",
+    "password": "$2b$12$pzT.WrzPaH1JZoRzyCrrren80/RmwFI9jVxltji4Jjm5QppIRYsEa",
+    "created": "2026-05-24T20:51:06.256Z"
+  }
+]

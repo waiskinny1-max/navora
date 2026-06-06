@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navora — Algorithm Evolution Engine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #000000;
+    --bg-raised: #080808;
+    --bg-card: #0c0c0c;
+    --bg-card-hover: #111111;
+    --fg: #ffffff;
+    --fg-secondary: #c8c8c8;
+    --fg-muted: #737373;
+    --fg-dim: #333333;
+    --accent: #ffffff;
+    --accent-blue: #5e9cff; /* Accent pulled from the logo's blue dot */
+    --accent-blue-subtle: rgba(94, 156, 255, 0.08);
+    --accent-subtle: rgba(255,255,255,0.04);
+    --accent-hover: rgba(255,255,255,0.08);
+    --border: #1a1a1a;
+    --border-light: #252525;
+    --border-hover: #3a3a3a;
+    --radius: 2px;
+    --font-mono: 'JetBrains Mono', monospace;
+    --font-sans: 'Inter', sans-serif;
+    --nav-h: 52px;
+  }
+
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--fg-secondary);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: var(--fg-dim); border-radius: 2px; }
+  ::selection { background: var(--accent-blue); color: #000; }
+
+  .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(0,0,0,0.85);
+    backdrop-filter: blur(16px) saturate(1.2);
+    border-bottom: 1px solid var(--border);
+    height: var(--nav-h);
+  }
+  nav .container {
+    display: flex; align-items: center; justify-content: space-between; height: 100%;
+  }
+  .nav-left { display: flex; align-items: center; gap: 36px; }
+  .nav-brand {
+    display: flex; align-items: center; text-decoration: none;
+  }
+   .nav-logo-img {
+     height: 60px; width: auto; display: block;
+     /* Since the logo has a black background, it blends seamlessly */
+   }
+  .nav-links { display: flex; gap: 2px; }
+  .nav-links a {
+    font-family: var(--font-mono); font-size: 10px; font-weight: 400;
+    color: var(--fg-muted); text-decoration: none;
+    padding: 5px 10px; border-radius: var(--radius);
+    transition: all 0.15s; letter-spacing: 0.3px;
+  }
+  .nav-links a:hover { color: var(--fg-secondary); background: var(--accent-subtle); }
+  .nav-links a.active { color: #fff; }
+  .nav-right { display: flex; align-items: center; gap: 16px; }
+  .nav-status {
+    display: flex; align-items: center; gap: 6px;
+    font-family: var(--font-mono); font-size: 10px; color: var(--fg-dim);
+  }
+  .nav-status-dot {
+    width: 5px; height: 5px; border-radius: 50%;
+    background: var(--accent-blue);
+    box-shadow: 0 0 8px var(--accent-blue);
+    animation: pulse-dot 3s ease-in-out infinite;
+  }
+  @keyframes pulse-dot { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  .nav-cta {
+    font-family: var(--font-mono); font-size: 10px; font-weight: 500;
+    padding: 5px 12px; border-radius: var(--radius);
+    background: #fff; color: #000;
+    text-decoration: none; transition: all 0.15s; letter-spacing: 0.3px;
+  }
+  .nav-cta:hover { background: var(--fg-secondary); }
+
+   /* ── HERO ── */
+   #hero {
+     position: relative; min-height: 100vh;
+     display: flex; align-items: center;
+     padding-top: var(--nav-h); overflow: hidden;
+   }
+    .hero-grid-bg {
+      position: absolute; inset: 0;
+      background: url('assets/bg1.png') center center/cover no-repeat;
+    }
+  .hero-content { position: relative; z-index: 2; max-width: 680px; }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-family: var(--font-mono); font-size: 10px; font-weight: 400;
+    color: var(--fg-muted); letter-spacing: 2px; text-transform: uppercase;
+    margin-bottom: 32px;
+  }
+  .hero-badge::before {
+    content: ''; width: 24px; height: 1px; background: var(--fg-dim);
+  }
+  .hero-title {
+    font-family: var(--font-sans);
+    font-size: clamp(48px, 8vw, 84px);
+    font-weight: 700; line-height: 0.95;
+    letter-spacing: -3px; margin-bottom: 24px; color: #fff;
+  }
+  .hero-title .thin { font-weight: 200; color: var(--fg-dim); }
+  .hero-desc {
+    font-size: 15px; line-height: 1.75;
+    color: var(--fg-muted); max-width: 460px; margin-bottom: 36px;
+  }
+  .hero-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  .btn {
+    font-family: var(--font-mono); font-size: 11px; font-weight: 500;
+    letter-spacing: 0.2px; padding: 9px 18px;
+    border: none; border-radius: var(--radius); cursor: pointer;
+    transition: all 0.15s; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 8px;
+  }
+  .btn-primary { background: #fff; color: #000; }
+  .btn-primary:hover { background: var(--fg-secondary); transform: translateY(-1px); }
+  .btn-secondary {
+    background: transparent; color: var(--fg-muted);
+    border: 1px solid var(--border-light);
+  }
+  .btn-secondary:hover { border-color: var(--border-hover); color: var(--fg-secondary); }
+  .btn-ghost { background: transparent; color: var(--fg-dim); border: none; padding: 9px 12px; }
+  .btn-ghost:hover { color: var(--fg-muted); }
+
+  .hero-aside {
+    position: absolute; right: 5%; top: 50%; transform: translateY(-50%);
+    z-index: 2; display: flex; flex-direction: column; gap: 1px; opacity: 0.15;
+  }
+  .hero-aside-line {
+    font-family: var(--font-mono); font-size: 9px;
+    color: #fff; letter-spacing: 1px; white-space: nowrap;
+  }
+
+  /* ── MANIFESTO ── */
+  #manifesto {
+    padding: 140px 0;
+    border-top: 1px solid var(--border);
+  }
+  .manifesto-text {
+    font-family: var(--font-sans);
+    font-size: clamp(20px, 3vw, 32px);
+    font-weight: 400; line-height: 1.5;
+    letter-spacing: -0.5px;
+    color: var(--fg-muted);
+    max-width: 840px;
+  }
+  .manifesto-text strong { color: #fff; font-weight: 600; }
+  .manifesto-text em { color: #fff; font-style: normal; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--fg-dim); }
+
+  /* ── SECTIONS ── */
+  section { padding: 120px 0; }
+  .section-header { margin-bottom: 56px; }
+  .section-eyebrow {
+    font-family: var(--font-mono); font-size: 10px; font-weight: 500;
+    letter-spacing: 2.5px; text-transform: uppercase;
+    color: var(--fg-muted); margin-bottom: 12px;
+  }
+  .section-heading {
+    font-family: var(--font-sans);
+    font-size: clamp(24px, 3.5vw, 36px);
+    font-weight: 600; letter-spacing: -1px; line-height: 1.15; color: #fff;
+  }
+  .section-subheading {
+    font-size: 14px; color: var(--fg-muted); line-height: 1.7;
+    max-width: 480px; margin-top: 12px;
+  }
+
+  /* ── HOW ── */
+  #how { border-top: 1px solid var(--border); }
+  .how-grid {
+    display: grid; grid-template-columns: 280px 1fr; gap: 40px;
+  }
+  .how-steps { display: flex; flex-direction: column; gap: 0; }
+  .how-step {
+    padding: 14px 16px; border-left: 1px solid var(--border);
+    cursor: pointer; transition: all 0.15s; position: relative;
+  }
+  .how-step.active { border-left-color: var(--accent-blue); background: var(--accent-blue-subtle); }
+  .how-step:hover { background: var(--accent-subtle); }
+  .how-step-num {
+    font-family: var(--font-mono); font-size: 9px; font-weight: 600;
+    color: var(--fg-dim); letter-spacing: 1.5px; margin-bottom: 2px;
+  }
+  .how-step.active .how-step-num { color: var(--accent-blue); }
+  .how-step-title {
+    font-family: var(--font-mono); font-size: 12px; font-weight: 600;
+    color: var(--fg-muted); margin-bottom: 1px;
+  }
+  .how-step.active .how-step-title { color: #fff; }
+  .how-step-brief { font-size: 11px; color: var(--fg-dim); line-height: 1.4; }
+
+  .how-detail {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 32px; min-height: 340px;
+  }
+  .how-detail-title {
+    font-family: var(--font-sans); font-size: 16px; font-weight: 600;
+    margin-bottom: 16px; color: #fff;
+  }
+  .how-detail-body {
+    font-size: 13px; color: var(--fg-muted); line-height: 1.8;
+  }
+  .how-detail-body strong { color: var(--fg-secondary); font-weight: 500; }
+  .how-detail-code {
+    margin-top: 20px; background: #050505;
+    border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 16px; font-family: var(--font-mono); font-size: 11px;
+    line-height: 1.7; color: var(--fg-muted); overflow-x: auto;
+  }
+  .how-detail-code .kw { color: #fff; font-weight: 600; }
+  .how-detail-code .fn { color: var(--accent-blue); }
+  .how-detail-code .str { color: var(--fg-muted); }
+  .how-detail-code .cmt { color: var(--fg-dim); font-style: italic; }
+  .how-detail-code .num { color: var(--fg-secondary); }
+
+  /* ── CAPABILITIES ── */
+  #capabilities { border-top: 1px solid var(--border); }
+  .cap-tabs {
+    display: flex; gap: 0; margin-bottom: 36px;
+    border-bottom: 1px solid var(--border);
+  }
+  .cap-tab {
+    font-family: var(--font-mono); font-size: 11px; font-weight: 400;
+    padding: 10px 16px; border: none; border-bottom: 1px solid transparent;
+    background: transparent; color: var(--fg-dim);
+    cursor: pointer; transition: all 0.15s; margin-bottom: -1px;
+  }
+  .cap-tab:hover { color: var(--fg-muted); }
+  .cap-tab.active { color: #fff; border-bottom-color: var(--accent-blue); }
+
+  .cap-panel { display: none; }
+  .cap-panel.active { display: block; }
+
+  .cap-cards {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px;
+    background: var(--border); border-radius: var(--radius); overflow: hidden;
+  }
+  .cap-card {
+    background: var(--bg-card); padding: 28px 24px;
+    transition: background 0.15s;
+  }
+  .cap-card:hover { background: var(--bg-card-hover); }
+  .cap-card-header { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+  .cap-card-icon {
+    width: 28px; height: 28px; border-radius: var(--radius);
+    display: flex; align-items: center; justify-content: center;
+    border: 1px solid var(--border-light); color: var(--fg-muted);
+  }
+  .cap-card-icon svg { width: 11px; height: 11px; }
+  .cap-card-name {
+    font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: #fff;
+  }
+  .cap-card-tag {
+    font-family: var(--font-mono); font-size: 9px; color: var(--fg-dim);
+    letter-spacing: 1px; text-transform: uppercase;
+  }
+  .cap-card-desc { font-size: 12px; color: var(--fg-muted); line-height: 1.7; }
+
+  /* ── COUNTERFORGE ── */
+  #counterforge { border-top: 1px solid var(--border); }
+  .cf-layout {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start;
+  }
+  .cf-diagram {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 32px;
+  }
+  .cf-flow { display: flex; flex-direction: column; gap: 0; }
+  .cf-stage {
+    display: flex; align-items: center; gap: 14px;
+    padding: 12px 0; border-bottom: 1px solid var(--border);
+    opacity: 0.3; transition: opacity 0.3s;
+  }
+  .cf-stage:last-child { border-bottom: none; }
+  .cf-stage.lit { opacity: 1; }
+  .cf-stage-icon {
+    width: 24px; height: 24px; border-radius: var(--radius);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    border: 1px solid var(--border-light); color: var(--fg-dim);
+    transition: all 0.2s;
+  }
+  .cf-stage-icon svg { width: 9px; height: 9px; }
+  .cf-stage.lit .cf-stage-icon { border-color: var(--accent-blue); color: var(--accent-blue); background: var(--accent-blue-subtle); }
+  .cf-stage.lit.broken .cf-stage-icon { border-color: #fff; color: #000; background: #fff; }
+  .cf-stage.lit.repair .cf-stage-icon { border-color: var(--fg-muted); color: #fff; background: rgba(255,255,255,0.1); }
+  .cf-stage-label {
+    font-family: var(--font-mono); font-size: 11px; font-weight: 500;
+    color: var(--fg-dim); transition: color 0.2s;
+  }
+  .cf-stage.lit .cf-stage-label { color: #fff; }
+  .cf-stage-detail { font-family: var(--font-mono); font-size: 9px; color: var(--fg-dim); }
+
+  .cf-text p { font-size: 13px; color: var(--fg-muted); line-height: 1.85; margin-bottom: 14px; }
+  .cf-text strong { color: var(--fg-secondary); font-weight: 500; }
+  .cf-stat-row { display: flex; gap: 8px; margin-top: 24px; }
+  .cf-stat {
+    flex: 1; background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 14px;
+  }
+  .cf-stat-val { font-family: var(--font-mono); font-size: 18px; font-weight: 700; color: #fff; }
+  .cf-stat-label { font-family: var(--font-mono); font-size: 8px; color: var(--fg-dim); letter-spacing: 1.5px; text-transform: uppercase; margin-top: 2px; }
+
+  /* ── ARCHITECTURE ── */
+  #architecture { border-top: 1px solid var(--border); }
+  .arch-diagram {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 0; margin-top: 48px; overflow: hidden;
+  }
+  .arch-layers { display: flex; flex-direction: column; }
+  .arch-layer { border-bottom: 1px solid var(--border); }
+  .arch-layer:last-child { border-bottom: none; }
+  .arch-layer-header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 12px 20px; cursor: pointer; transition: background 0.1s;
+  }
+  .arch-layer-header:hover { background: var(--accent-subtle); }
+  .arch-layer-name {
+    font-family: var(--font-mono); font-size: 11px; font-weight: 500;
+    color: var(--fg-secondary); display: flex; align-items: center; gap: 10px;
+  }
+  .arch-layer-name .dot { width: 6px; height: 6px; background: var(--fg-dim); }
+  .arch-layer-tag { font-family: var(--font-mono); font-size: 9px; color: var(--fg-dim); letter-spacing: 1px; text-transform: uppercase; }
+  .arch-layer-body {
+    padding: 0 20px 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px;
+    display: none;
+  }
+  .arch-layer.expanded .arch-layer-body { display: grid; }
+  .arch-module {
+    background: #050505; border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 8px 10px;
+  }
+  .arch-module-name { font-family: var(--font-mono); font-size: 10px; font-weight: 500; color: var(--fg-secondary); }
+  .arch-module-desc { font-size: 9px; color: var(--fg-dim); margin-top: 1px; line-height: 1.4; }
+
+  /* ── TELEMETRY ── */
+  #telemetry { border-top: 1px solid var(--border); }
+  .tele-dashboard {
+    margin-top: 48px; background: #050505;
+    border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden;
+  }
+  .tele-titlebar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 8px 16px; border-bottom: 1px solid var(--border); background: var(--bg-card);
+  }
+  .tele-titlebar-left {
+    display: flex; align-items: center; gap: 10px;
+    font-family: var(--font-mono); font-size: 10px; color: var(--fg-dim);
+  }
+  .tele-dots { display: flex; gap: 4px; }
+  .tele-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--fg-dim); }
+  .tele-dot.g { background: var(--accent-blue); }
+  .tele-body {
+    display: grid; grid-template-columns: 200px 1fr 200px; gap: 0; min-height: 280px;
+  }
+  .tele-col { padding: 16px; border-right: 1px solid var(--border); }
+  .tele-col:last-child { border-right: none; }
+  .tele-col-title {
+    font-family: var(--font-mono); font-size: 9px; font-weight: 500;
+    letter-spacing: 2px; text-transform: uppercase; color: var(--fg-dim); margin-bottom: 12px;
+  }
+  .tele-op {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 5px 0; border-bottom: 1px solid var(--border);
+  }
+  .tele-op-name { font-family: var(--font-mono); font-size: 10px; color: var(--fg-muted); }
+  .tele-op-delta { font-family: var(--font-mono); font-size: 10px; font-weight: 600; }
+  .tele-op-delta.up { color: var(--accent-blue); }
+  .tele-op-delta.flat { color: var(--fg-muted); }
+  .tele-op-delta.down { color: var(--fg-dim); }
+
+  .tele-center { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; }
+  .tele-gauge { position: relative; width: 140px; height: 140px; }
+  .tele-gauge svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+  .tele-gauge-bg { fill: none; stroke: var(--border); stroke-width: 3; }
+  .tele-gauge-fill {
+    fill: none; stroke: var(--accent-blue); stroke-width: 3;
+    stroke-linecap: square;
+    stroke-dasharray: 377; stroke-dashoffset: 377;
+    transition: stroke-dashoffset 2s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .tele-gauge-inner {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); text-align: center;
+  }
+  .tele-gauge-val { font-family: var(--font-mono); font-size: 26px; font-weight: 700; color: #fff; }
+  .tele-gauge-unit { font-family: var(--font-mono); font-size: 8px; color: var(--fg-dim); letter-spacing: 2px; text-transform: uppercase; }
+  .tele-sub-metrics { display: flex; gap: 24px; margin-top: 24px; }
+  .tele-sub { text-align: center; }
+  .tele-sub-val { font-family: var(--font-mono); font-size: 16px; font-weight: 600; color: var(--fg-secondary); }
+  .tele-sub-label { font-family: var(--font-mono); font-size: 8px; color: var(--fg-dim); letter-spacing: 1.5px; text-transform: uppercase; }
+
+  .tele-mem-entry {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 8px 10px; margin-bottom: 4px;
+  }
+  .tele-mem-key { font-family: var(--font-mono); font-size: 8px; color: var(--fg-dim); letter-spacing: 1px; text-transform: uppercase; }
+  .tele-mem-val { font-family: var(--font-mono); font-size: 10px; font-weight: 500; color: var(--fg-muted); margin-top: 1px; }
+
+  /* ── RESEARCH ── */
+  #research { border-top: 1px solid var(--border); }
+  .research-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 48px; }
+  .research-card {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 24px; transition: border-color 0.15s;
+  }
+  .research-card:hover { border-color: var(--border-hover); }
+  .research-card-tag {
+    display: inline-block; font-family: var(--font-mono); font-size: 9px; font-weight: 600;
+    letter-spacing: 1.5px; text-transform: uppercase; padding: 2px 6px;
+    border: 1px solid var(--border-light); color: var(--fg-muted); margin-bottom: 12px;
+  }
+  .research-card-title { font-family: var(--font-sans); font-size: 14px; font-weight: 600; color: #fff; margin-bottom: 8px; line-height: 1.35; }
+  .research-card-desc { font-size: 12px; color: var(--fg-muted); line-height: 1.65; margin-bottom: 14px; }
+  .research-card-meta { display: flex; align-items: center; gap: 14px; font-family: var(--font-mono); font-size: 9px; color: var(--fg-dim); }
+
+  /* ── DOCS ── */
+  #docs { border-top: 1px solid var(--border); }
+  .docs-layout { display: grid; grid-template-columns: 180px 1fr; gap: 32px; margin-top: 48px; }
+  .docs-sidebar { position: sticky; top: calc(var(--nav-h) + 20px); align-self: start; }
+  .docs-sidebar-section {
+    font-family: var(--font-mono); font-size: 8px; font-weight: 600;
+    letter-spacing: 2px; text-transform: uppercase; color: var(--fg-dim); margin-bottom: 6px; margin-top: 14px;
+  }
+  .docs-sidebar-section:first-child { margin-top: 0; }
+  .docs-sidebar-link {
+    display: block; font-family: var(--font-mono); font-size: 10px;
+    color: var(--fg-dim); text-decoration: none; padding: 3px 0 3px 8px;
+    border-left: 1px solid var(--border); transition: all 0.1s; cursor: pointer;
+  }
+  .docs-sidebar-link:hover { color: var(--fg-muted); border-left-color: var(--fg-dim); }
+  .docs-sidebar-link.active { color: #fff; border-left-color: var(--accent-blue); }
+  .docs-content {
+    background: #050505; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden;
+  }
+  .docs-content-header {
+    padding: 12px 16px; border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between; background: var(--bg-card);
+  }
+  .docs-content-title { font-family: var(--font-mono); font-size: 11px; font-weight: 600; color: #fff; }
+  .docs-action-btn {
+    font-family: var(--font-mono); font-size: 9px; color: var(--fg-dim); background: #000;
+    border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 3px 8px; cursor: pointer; transition: all 0.1s; display: flex; align-items: center; gap: 4px;
+  }
+  .docs-action-btn:hover { border-color: var(--border-hover); color: var(--fg-muted); }
+  .docs-code {
+    padding: 20px; font-family: var(--font-mono); font-size: 11px;
+    line-height: 1.75; color: var(--fg-muted); overflow-x: auto; white-space: pre;
+  }
+  .docs-code .kw { color: #fff; font-weight: 600; }
+  .docs-code .fn { color: var(--accent-blue); }
+  .docs-code .str { color: var(--fg-muted); }
+  .docs-code .cmt { color: var(--fg-dim); font-style: italic; }
+  .docs-code .type { color: var(--fg-dim); }
+  .docs-code .num { color: var(--fg-secondary); }
+
+  /* ── CHANGELOG ── */
+  #changelog { border-top: 1px solid var(--border); }
+  .changelog-timeline { margin-top: 48px; }
+  .changelog-entry {
+    display: grid; grid-template-columns: 100px 1fr; gap: 24px;
+    padding: 20px 0; border-bottom: 1px solid var(--border);
+  }
+  .changelog-entry:last-child { border-bottom: none; }
+  .changelog-ver { font-family: var(--font-mono); font-size: 12px; font-weight: 700; color: #fff; }
+  .changelog-date { font-family: var(--font-mono); font-size: 9px; color: var(--fg-dim); margin-top: 2px; }
+  .changelog-body-title { font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--fg-secondary); margin-bottom: 6px; }
+  .changelog-items { list-style: none; }
+  .changelog-items li {
+    font-size: 12px; color: var(--fg-muted); line-height: 1.7;
+    padding-left: 14px; position: relative;
+  }
+  .changelog-items li::before {
+    content: ''; position: absolute; left: 0; top: 9px;
+    width: 3px; height: 3px; border-radius: 50%; background: var(--fg-dim);
+  }
+  .changelog-items li.feature::before { background: var(--accent-blue); }
+  .changelog-items li.breaking::before { background: var(--fg-muted); }
+
+  /* ── FOOTER ── */
+  footer { border-top: 1px solid var(--border); padding: 56px 0 32px; }
+  .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 40px; }
+  .footer-brand-col .footer-brand {
+    font-family: var(--font-sans); font-size: 14px; font-weight: 600; color: #fff;
+    display: flex; align-items: center; margin-bottom: 10px;
+  }
+   .footer-logo-img { height: 48px; width: auto; display: block; }
+  .footer-brand-desc { font-size: 12px; color: var(--fg-dim); line-height: 1.6; max-width: 260px; margin-top: 12px; }
+  .footer-col-title {
+    font-family: var(--font-mono); font-size: 9px; font-weight: 600;
+    letter-spacing: 2px; text-transform: uppercase; color: var(--fg-muted); margin-bottom: 12px;
+  }
+  .footer-col a {
+    display: block; font-size: 12px; color: var(--fg-dim);
+    text-decoration: none; padding: 2px 0; transition: color 0.1s;
+  }
+  .footer-col a:hover { color: var(--fg-secondary); }
+  .footer-bottom {
+    display: flex; justify-content: space-between; align-items: center;
+    padding-top: 20px; border-top: 1px solid var(--border);
+    font-family: var(--font-mono); font-size: 9px; color: var(--fg-dim);
+  }
+
+  .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.5s ease, transform 0.5s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+
+  @media (max-width: 960px) {
+    .how-grid, .cf-layout, .research-grid { grid-template-columns: 1fr; gap: 32px; }
+    .docs-layout { grid-template-columns: 1fr; }
+    .docs-sidebar { display: none; }
+    .tele-body { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .hero-aside { display: none; }
+  }
+  @media (max-width: 640px) {
+    .cap-cards { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+    .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+    .changelog-entry { grid-template-columns: 1fr; gap: 8px; }
+    .cf-stat-row { flex-direction: column; }
+    section { padding: 80px 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { transition: none; opacity: 1; transform: none; }
+    .tele-gauge-fill { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="ic-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+  <symbol id="ic-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></symbol>
+  <symbol id="ic-arrows" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3L3 8l5 5"/><path d="M16 3l5 5-5 5"/><path d="M3 8h18"/><path d="M8 16l-5 5 5 5"/><path d="M16 16l5 5-5 5"/><path d="M3 21h18"/></symbol>
+  <symbol id="ic-broadcast" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18.36 6.64a9 9 0 1 1-12.73 0"/><path d="M15.54 9.46a5 5 0 1 1-7.07 0"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="ic-crosshair" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M22 12h-4M6 12H2M12 6V2M12 22v-4"/><circle cx="12" cy="12" r="2"/></symbol>
+  <symbol id="ic-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></symbol>
+  <symbol id="ic-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="ic-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h2"/><path d="M18 9h2a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-2"/><path d="M6 3h12v8a6 6 0 0 1-12 0V3z"/><path d="M12 15v6"/><path d="M9 21h6"/></symbol>
+  <symbol id="ic-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+  <symbol id="ic-bug" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M4 8h16"/><path d="M4 12h16"/><path d="M4 16a8 8 0 0 0 16 0"/><path d="M12 12v8"/><path d="M8 20l-2 3"/><path d="M16 20l2 3"/></symbol>
+  <symbol id="ic-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></symbol>
+  <symbol id="ic-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="ic-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 3h6v5l4 11H5l4-11V3z"/><path d="M9 3h6"/><path d="M7 13h10"/></symbol>
+  <symbol id="ic-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></symbol>
+  <symbol id="ic-diagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v4"/><path d="M7 17l2-3"/><path d="M17 17l-2-3"/></symbol>
+  <symbol id="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+</svg>
+
+<nav>
+  <div class="container">
+   <div class="nav-left">
+      <a href="#hero" class="nav-brand">
+        <img src="assets/logo.png" alt="Navora Logo" class="nav-logo-img">
+      </a>
+      <div class="nav-links">
+        <a href="#manifesto">Concept</a>
+        <a href="#how">How</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#research">Research</a>
+        <a href="#docs">Docs</a>
+        <a href="#changelog">Changelog</a>
+      </div>
+    </div>
+   <div class="nav-right">
+     <div class="nav-status"><div class="nav-status-dot"></div><span>v0.8.3</span></div>
+     <a href="pages/login.html" class="nav-cta">Login</a>
+     <a href="pages/register.html" class="nav-cta btn-secondary">Register</a>
+   </div>
+  </div>
+</nav>
+
+<section id="hero">
+  <div class="hero-grid-bg"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">Algorithm Evolution Engine</div>
+      <h1 class="hero-title">Navora</h1>
+      <p class="hero-desc">A self-improving algorithm search and repair engine. Generate candidates, test them, break them, repair them, remember what worked — produce a stronger champion.</p>
+      <div class="hero-actions">
+        <a href="#how" class="btn btn-primary">Explore <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a href="#docs" class="btn btn-secondary">Docs</a>
+        <a href="#architecture" class="btn btn-ghost">Architecture</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-aside" aria-hidden="true">
+    <div class="hero-aside-line">NAVARA::INIT &mdash; v0.8.3</div>
+    <div class="hero-aside-line">BEAM_WIDTH=ADAPTIVE</div>
+    <div class="hero-aside-line">LOOKAHEAD=MACRO</div>
+    <div class="hero-aside-line">TELEMETRY=LIVE</div>
+    <div class="hero-aside-line">STRATEGY=CONTEXTUAL</div>
+    <div class="hero-aside-line">MEMORY=PERSIST</div>
+    <div class="hero-aside-line">COUNTERFORGE=ACTIVE</div>
+    <div class="hero-aside-line">&mdash;&mdash;&mdash;&mdash;&mdash;&mdash;&mdash;&mdash;</div>
+    <div class="hero-aside-line">STATUS: OPERATIONAL</div>
+    <div class="hero-aside-line">CHAMPION: 0.8142</div>
+  </div>
+</section>
+
+<section id="manifesto">
+  <div class="container">
+    <div class="manifesto-text reveal">
+      Navora is <strong>not a chatbot</strong>. It is not a wrapper around an API, and it is not a prompt engineering framework. It is an <em>algorithm search engine</em> that <strong>evolves executable solutions</strong> through structured mutation, adversarial testing, and persistent learning &mdash; then <em>repairs what it breaks</em> and remembers what worked.
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">How It Works</div>
+      <h2 class="section-heading">The Execution Loop</h2>
+      <p class="section-subheading">Seven stages. Each one pressures the candidate into something stronger.</p>
+    </div>
+    <div class="how-grid reveal">
+      <div class="how-steps" id="how-steps">
+        <div class="how-step active" data-step="0"><div class="how-step-num">01</div><div class="how-step-title">Seed</div><div class="how-step-brief">Initialize candidate or template</div></div>
+        <div class="how-step" data-step="1"><div class="how-step-num">02</div><div class="how-step-title">Generate</div><div class="how-step-brief">Apply operators to produce variations</div></div>
+        <div class="how-step" data-step="2"><div class="how-step-num">03</div><div class="how-step-title">Evaluate</div><div class="how-step-brief">Score in the arena</div></div>
+        <div class="how-step" data-step="3"><div class="how-step-num">04</div><div class="how-step-title">Select</div><div class="how-step-brief">Keep fittest, adjust beam</div></div>
+        <div class="how-step" data-step="4"><div class="how-step-num">05</div><div class="how-step-title">Learn</div><div class="how-step-brief">Update telemetry, persist</div></div>
+        <div class="how-step" data-step="5"><div class="how-step-num">06</div><div class="how-step-title">Attack</div><div class="how-step-brief">CounterForge targets champion</div></div>
+        <div class="how-step" data-step="6"><div class="how-step-num">07</div><div class="how-step-title">Repair</div><div class="how-step-brief">Fix weaknesses, emit champion</div></div>
+      </div>
+      <div class="how-detail" id="how-detail"></div>
+    </div>
+  </div>
+</section>
+
+<section id="capabilities">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Capabilities</div>
+      <h2 class="section-heading">Mechanisms</h2>
+      <p class="section-subheading">Six core mechanisms, each addressing a different failure mode in algorithm search.</p>
+    </div>
+    <div class="reveal">
+      <div class="cap-tabs" id="cap-tabs">
+        <button class="cap-tab active" data-tab="search">Search</button>
+        <button class="cap-tab" data-tab="learning">Learning</button>
+        <button class="cap-tab" data-tab="hardening">Hardening</button>
+      </div>
+      <div class="cap-panel active" id="panel-search">
+        <div class="cap-cards">
+          <div class="cap-card">
+            <div class="cap-card-header"><div class="cap-card-icon"><svg><use href="#ic-search"/></svg></div><div><div class="cap-card-name">Macro Lookahead</div><div class="cap-card-tag">Multi-step sequences</div></div></div>
+            <div class="cap-card-desc">Instead of applying one operator at a time, Navora tests entire multi-step operator sequences before committing. It looks ahead through the chain of transformations to see which path actually leads to improvement — not just which first step looks promising.</div>
+          </div>
+          <div class="cap-card">
+            <div class="cap-card-header"><div class="cap-card-icon"><svg><use href="#ic-arrows"/></svg></div><div><div class="cap-card-name">Adaptive Beam Search</div><div class="cap-card-tag">Dynamic width</div></div></div>
+            <div class="cap-card-desc">The search beam widens when progress is steady and the landscape is rich with improvements. It narrows when the gradient flattens or the space becomes deceptive. Fixed beam widths waste compute — Navora adapts its reach to actual difficulty.</div>
+          </div>
+        </div>
+      </div>
+      <div class="cap-panel" id="panel-learning">
+        <div class="cap-cards">
+          <div class="cap-card">
+            <div class="cap-card-header"><div class="cap-card-icon"><svg><use href="#ic-broadcast"/></svg></div><div><div class="cap-card-name">Live Operator Telemetry</div><div class="cap-card-tag">Real-time tracking</div></div></div>
+            <div class="cap-card-desc">Every operator's hit rate, improvement delta, and failure signature is tracked in real time. Not aggregate statistics — per-context, per-round telemetry. The system doesn't guess what works. It measures continuously.</div>
+          </div>
+          <div class="cap-card">
+            <div class="cap-card-header"><div class="cap-card-icon"><svg><use href="#ic-crosshair"/></svg></div><div><div class="cap-card-name">Contextual Strategy</div><div class="cap-card-tag">Task-aware selection</div></div></div>
+            <div class="cap-card-desc">Operator success is judged by task context, not globally. A mutation that helps on sorting problems might actively hurt on graph traversal. Navora learns which operators work for which contexts.</div>
+          </div>
+          <div class="cap-card" style="grid-column: 1 / -1;">
+            <div class="cap-card-header"><div class="cap-card-icon"><svg><use href="#ic-database"/></svg></div><div><div class="cap-card-name">Persistent Memory</div><div class="cap-card-tag">Cross-run learning</div></div></div>
+            <div class="cap-card-desc">Useful patterns, failed approaches, and operator-context pairings are persisted across runs. Navora doesn't start from scratch — it carries institutional knowledge forward. The memory store is queryable. Failure patterns are stored too, so the engine avoids wasting budget on known-bad transformations.</div>
+          </div>
+        </div>
+      </div>
+      <div class="cap-panel" id="panel-hardening">
+        <div class="cap-cards">
+          <div class="cap-card" style="grid-column: 1 / -1;">
+            <div class="cap-card-header"><div class="cap-card-icon"><svg><use href="#ic-shield"/></svg></div><div><div class="cap-card-name">CounterForge</div><div class="cap-card-tag">Adversarial hardening</div></div></div>
+            <div class="cap-card-desc">Once Navora produces a champion, CounterForge tries to destroy it. It generates adversarial test cases specifically designed to exploit weak points — edge cases, boundary conditions, pathological inputs. If the champion fails, the failure feeds back into the repair loop. Repair operators attempt to fix the weakness while preserving existing strengths. The cycle repeats: attack, find weakness, repair, re-attack. Each pass hardens the champion until no more weaknesses can be found or the repair budget is exhausted.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="counterforge">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Adversarial Loop</div>
+      <h2 class="section-heading">CounterForge</h2>
+      <p class="section-subheading">Attack the champion. Find the weakness. Repair it. Repeat.</p>
+    </div>
+    <div class="cf-layout">
+      <div class="cf-diagram reveal" id="cf-diagram">
+        <div class="cf-flow">
+          <div class="cf-stage lit" id="cf-s0"><div class="cf-stage-icon"><svg><use href="#ic-trophy"/></svg></div><div><div class="cf-stage-label">Champion Selected</div><div class="cf-stage-detail">f=0.8142 &middot; 287 candidates</div></div></div>
+          <div class="cf-stage" id="cf-s1"><div class="cf-stage-icon"><svg><use href="#ic-bolt"/></svg></div><div><div class="cf-stage-label">Adversarial Attack</div><div class="cf-stage-detail">Generating targeted edge cases...</div></div></div>
+          <div class="cf-stage broken" id="cf-s2"><div class="cf-stage-icon"><svg><use href="#ic-bug"/></svg></div><div><div class="cf-stage-label">Weakness Exposed</div><div class="cf-stage-detail">f=0.6103 on adversarial input</div></div></div>
+          <div class="cf-stage" id="cf-s3"><div class="cf-stage-icon"><svg><use href="#ic-wrench"/></svg></div><div><div class="cf-stage-label">Repair Initiated</div><div class="cf-stage-detail">Targeted patch + regression guard</div></div></div>
+          <div class="cf-stage repair" id="cf-s4"><div class="cf-stage-icon"><svg><use href="#ic-check"/></svg></div><div><div class="cf-stage-label">Champion Hardened</div><div class="cf-stage-detail">f=0.8291 &middot; regressions clear</div></div></div>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <div class="cf-text">
+          <p>Once Navora produces a champion candidate, CounterForge activates. It generates inputs specifically designed to break the current champion — boundary conditions, distribution shifts, edge cases that the normal arena might never produce.</p>
+          <p>If the champion fails on an adversarial case, CounterForge feeds the failure into the <strong>repair loop</strong>, where targeted patch operators attempt to fix the weakness while preserving existing fitness on all prior test cases.</p>
+          <p>Repair is not a rewrite. It's a surgical patch that maintains performance on known-good cases while extending coverage to the newly discovered edge. The regression guard ensures fixes don't silently break something else.</p>
+        </div>
+        <div class="cf-stat-row">
+          <div class="cf-stat"><div class="cf-stat-val">4.2x</div><div class="cf-stat-label">Robustness gain</div></div>
+          <div class="cf-stat"><div class="cf-stat-val">3</div><div class="cf-stat-label">Attacks / run</div></div>
+          <div class="cf-stat"><div class="cf-stat-val">91%</div><div class="cf-stat-label">Repair rate</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="architecture">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">System Design</div>
+      <h2 class="section-heading">Architecture</h2>
+      <p class="section-subheading">Four layers. Narrow interfaces. Distinct responsibilities.</p>
+    </div>
+    <div class="arch-diagram reveal">
+      <div class="arch-layers">
+        <div class="arch-layer expanded">
+          <div class="arch-layer-header"><div class="arch-layer-name"><div class="dot"></div> Interface Layer</div><div class="arch-layer-tag">I/O</div></div>
+          <div class="arch-layer-body">
+            <div class="arch-module"><div class="arch-module-name">TaskSpec</div><div class="arch-module-desc">Problem definition</div></div>
+            <div class="arch-module"><div class="arch-module-name">ArenaRunner</div><div class="arch-module-desc">Candidate evaluation</div></div>
+            <div class="arch-module"><div class="arch-module-name">ChampionExport</div><div class="arch-module-desc">Final serialization</div></div>
+            <div class="arch-module"><div class="arch-module-name">MemQuery</div><div class="arch-module-desc">Memory queries</div></div>
+          </div>
+        </div>
+        <div class="arch-layer">
+          <div class="arch-layer-header"><div class="arch-layer-name"><div class="dot"></div> Search Layer</div><div class="arch-layer-tag">Evolution</div></div>
+          <div class="arch-layer-body">
+            <div class="arch-module"><div class="arch-module-name">BeamController</div><div class="arch-module-desc">Adaptive width</div></div>
+            <div class="arch-module"><div class="arch-module-name">OpScheduler</div><div class="arch-module-desc">Operator sequencing</div></div>
+            <div class="arch-module"><div class="arch-module-name">Lookahead</div><div class="arch-module-desc">Multi-step testing</div></div>
+            <div class="arch-module"><div class="arch-module-name">CandidatePool</div><div class="arch-module-desc">Generation &amp; selection</div></div>
+          </div>
+        </div>
+        <div class="arch-layer">
+          <div class="arch-layer-header"><div class="arch-layer-name"><div class="dot"></div> Intelligence Layer</div><div class="arch-layer-tag">Learning</div></div>
+          <div class="arch-layer-body">
+            <div class="arch-module"><div class="arch-module-name">TelemetryEngine</div><div class="arch-module-desc">Live tracking</div></div>
+            <div class="arch-module"><div class="arch-module-name">ContextModel</div><div class="arch-module-desc">Task-operator map</div></div>
+            <div class="arch-module"><div class="arch-module-name">MemStore</div><div class="arch-module-desc">Pattern memory</div></div>
+            <div class="arch-module"><div class="arch-module-name">StrategyPlanner</div><div class="arch-module-desc">Contextual strategy</div></div>
+          </div>
+        </div>
+        <div class="arch-layer">
+          <div class="arch-layer-header"><div class="arch-layer-name"><div class="dot"></div> Adversarial Layer</div><div class="arch-layer-tag">CounterForge</div></div>
+          <div class="arch-layer-body">
+            <div class="arch-module"><div class="arch-module-name">AttackGenerator</div><div class="arch-module-desc">Adversarial synthesis</div></div>
+            <div class="arch-module"><div class="arch-module-name">WeaknessDetector</div><div class="arch-module-desc">Failure localization</div></div>
+            <div class="arch-module"><div class="arch-module-name">RepairEngine</div><div class="arch-module-desc">Targeted patching</div></div>
+            <div class="arch-module"><div class="arch-module-name">HardeningLoop</div><div class="arch-module-desc">Attack-repair cycle</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="telemetry">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Live Diagnostics</div>
+      <h2 class="section-heading">Operator Telemetry</h2>
+      <p class="section-subheading">Every operator's contribution is measured in real time.</p>
+    </div>
+    <div class="tele-dashboard reveal">
+      <div class="tele-titlebar">
+        <div class="tele-titlebar-left"><div class="tele-dots"><div class="tele-dot"></div><div class="tele-dot"></div><div class="tele-dot g"></div></div><span>navora-telemetry &mdash; run #047</span></div>
+        <div style="font-family:var(--font-mono);font-size:9px;color:var(--fg-dim)">1.2s</div>
+      </div>
+      <div class="tele-body">
+        <div class="tele-col">
+          <div class="tele-col-title">Operator Delta</div>
+          <div class="tele-op"><span class="tele-op-name">mutate_params</span><span class="tele-op-delta up">+0.34</span></div>
+          <div class="tele-op"><span class="tele-op-name">swap_branch</span><span class="tele-op-delta up">+0.28</span></div>
+          <div class="tele-op"><span class="tele-op-name">expand_case</span><span class="tele-op-delta up">+0.22</span></div>
+          <div class="tele-op"><span class="tele-op-name">reorder_loop</span><span class="tele-op-delta flat">+0.12</span></div>
+          <div class="tele-op"><span class="tele-op-name">inject_check</span><span class="tele-op-delta flat">+0.09</span></div>
+          <div class="tele-op"><span class="tele-op-name">merge_paths</span><span class="tele-op-delta flat">+0.07</span></div>
+          <div class="tele-op"><span class="tele-op-name">fold_expr</span><span class="tele-op-delta down">-0.03</span></div>
+          <div class="tele-op"><span class="tele-op-name">shuffle_ops</span><span class="tele-op-delta down">-0.11</span></div>
+        </div>
+        <div class="tele-col tele-center">
+          <div class="tele-gauge">
+            <svg viewBox="0 0 128 128"><circle class="tele-gauge-bg" cx="64" cy="64" r="60"/><circle class="tele-gauge-fill" id="gauge-fill" cx="64" cy="64" r="60"/></svg>
+            <div class="tele-gauge-inner"><div class="tele-gauge-val" id="gauge-val">0.00</div><div class="tele-gauge-unit">fitness</div></div>
+          </div>
+          <div class="tele-sub-metrics">
+            <div class="tele-sub"><div class="tele-sub-val">14</div><div class="tele-sub-label">Round</div></div>
+            <div class="tele-sub"><div class="tele-sub-val">287</div><div class="tele-sub-label">Cands</div></div>
+            <div class="tele-sub"><div class="tele-sub-val">6</div><div class="tele-sub-label">Beam</div></div>
+          </div>
+        </div>
+        <div class="tele-col">
+          <div class="tele-col-title">Run Memory</div>
+          <div class="tele-mem-entry"><div class="tele-mem-key">BEST OP</div><div class="tele-mem-val">mutate_params</div></div>
+          <div class="tele-mem-entry"><div class="tele-mem-key">WORST OP</div><div class="tele-mem-val">shuffle_ops</div></div>
+          <div class="tele-mem-entry"><div class="tele-mem-key">BEAM TREND</div><div class="tele-mem-val">Widening</div></div>
+          <div class="tele-mem-entry"><div class="tele-mem-key">CF ATTACKS</div><div class="tele-mem-val">3 resolved</div></div>
+          <div class="tele-mem-entry"><div class="tele-mem-key">LOOKAHEAD</div><div class="tele-mem-val">7 / 12 hits</div></div>
+          <div class="tele-mem-entry"><div class="tele-mem-key">PATTERNS</div><div class="tele-mem-val">42 stored</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Research</div>
+      <h2 class="section-heading">Lab Notes</h2>
+      <p class="section-subheading">Active experiments and analyses.</p>
+    </div>
+    <div class="research-grid">
+      <div class="research-card reveal">
+        <div class="research-card-tag">Experiment</div>
+        <div class="research-card-title">Lookahead Depth vs. Compute Budget</div>
+        <div class="research-card-desc">Measuring the break-even point where macro lookahead's sequence testing cost is outweighed by the reduction in wasted rounds. Early data suggests depth 3-4 is optimal.</div>
+        <div class="research-card-meta"><span><svg><use href="#ic-calendar"/></svg> 2024-12</span><span><svg><use href="#ic-flask"/></svg> 128 runs</span></div>
+      </div>
+      <div class="research-card reveal reveal-delay-1">
+        <div class="research-card-tag">Benchmark</div>
+        <div class="research-card-title">Navora vs. Random Search vs. Hill Climbing</div>
+        <div class="research-card-desc">Head-to-head on 15 problem classes. Navora outperforms random search by 4-12x and hill climbing by 2-5x on non-convex landscapes.</div>
+        <div class="research-card-meta"><span><svg><use href="#ic-calendar"/></svg> 2024-11</span><span><svg><use href="#ic-chart"/></svg> 15 classes</span></div>
+      </div>
+      <div class="research-card reveal reveal-delay-2">
+        <div class="research-card-tag">Analysis</div>
+        <div class="research-card-title">Operator Context Sensitivity Map</div>
+        <div class="research-card-desc">Mapping which operators are context-sensitive vs. universally useful. mutate_params shows strong positive signal across all contexts.</div>
+        <div class="research-card-meta"><span><svg><use href="#ic-calendar"/></svg> 2024-11</span><span><svg><use href="#ic-diagram"/></svg> 8 operators</span></div>
+      </div>
+      <div class="research-card reveal reveal-delay-3">
+        <div class="research-card-tag">WIP</div>
+        <div class="research-card-title">Cross-Domain Memory Transfer</div>
+        <div class="research-card-desc">Can patterns learned on sorting transfer to graph traversal? Selective transfer is possible but requires careful context matching.</div>
+        <div class="research-card-meta"><span><svg><use href="#ic-calendar"/></svg> 2024-12</span><span><svg><use href="#ic-flask"/></svg> Phase 1</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="docs">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Documentation</div>
+      <h2 class="section-heading">API Reference</h2>
+    </div>
+    <div class="docs-layout reveal">
+      <div class="docs-sidebar">
+        <div class="docs-sidebar-section">Getting Started</div>
+        <div class="docs-sidebar-link active" data-doc="init">navora.init()</div>
+        <div class="docs-sidebar-link" data-doc="run">navora.run()</div>
+        <div class="docs-sidebar-section">Configuration</div>
+        <div class="docs-sidebar-link" data-doc="spec">TaskSpec</div>
+        <div class="docs-sidebar-link" data-doc="arena">ArenaConfig</div>
+        <div class="docs-sidebar-link" data-doc="beam">BeamPolicy</div>
+        <div class="docs-sidebar-section">Output</div>
+        <div class="docs-sidebar-link" data-doc="champion">Champion</div>
+        <div class="docs-sidebar-link" data-doc="report">RunReport</div>
+      </div>
+      <div class="docs-content" id="docs-content"></div>
+    </div>
+  </div>
+</section>
+
+<section id="changelog">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Changelog</div>
+      <h2 class="section-heading">Versions</h2>
+    </div>
+    <div class="changelog-timeline reveal">
+      <div class="changelog-entry">
+        <div><div class="changelog-ver">v0.8.3</div><div class="changelog-date">2024-12-09</div></div>
+        <div>
+          <div class="changelog-body-title">CounterForge hardening loop</div>
+          <ul class="changelog-items">
+            <li class="feature">Added adversarial attack generation with context-aware case synthesis</li>
+            <li class="feature">Added repair engine with regression guard</li>
+            <li>Fixed beam width oscillation on deceptive landscapes</li>
+            <li>Telemetry now correctly reports negative-delta operators</li>
+          </ul>
+        </div>
+      </div>
+      <div class="changelog-entry">
+        <div><div class="changelog-ver">v0.7.0</div><div class="changelog-date">2024-10-22</div></div>
+        <div>
+          <div class="changelog-body-title">Persistent memory &amp; contextual strategy</div>
+          <ul class="changelog-items">
+            <li class="feature">Added cross-run persistent memory store</li>
+            <li class="feature">Added contextual strategy for operator selection</li>
+            <li class="breaking">Memory store format changed — run navora.migrate() to upgrade</li>
+            <li>Lookahead cache invalidation on arena spec change</li>
+          </ul>
+        </div>
+      </div>
+      <div class="changelog-entry">
+        <div><div class="changelog-ver">v0.5.0</div><div class="changelog-date">2024-08-14</div></div>
+        <div>
+          <div class="changelog-body-title">Macro lookahead &amp; adaptive beam</div>
+          <ul class="changelog-items">
+            <li class="feature">Added macro lookahead</li>
+            <li class="feature">Added adaptive beam search</li>
+            <li class="feature">Added live operator telemetry</li>
+            <li>Fixed candidate pool overflow</li>
+          </ul>
+        </div>
+      </div>
+      <div class="changelog-entry">
+        <div><div class="changelog-ver">v0.2.0</div><div class="changelog-date">2024-05-30</div></div>
+        <div>
+          <div class="changelog-body-title">Initial release</div>
+          <ul class="changelog-items">
+            <li class="feature">Core execution loop: seed, generate, evaluate, select</li>
+            <li class="feature">8 base operators</li>
+            <li class="feature">Basic arena runner</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand-col">
+         <div class="footer-brand">
+           <img src="assets/logo.png" alt="Navora Logo" class="footer-logo-img">
+         </div>
+        <div class="footer-brand-desc">Algorithm evolution engine. Not a chatbot. Not a wrapper. A search and repair system.</div>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Product</div>
+        <a href="#how">How It Works</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#counterforge">CounterForge</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#telemetry">Telemetry</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Resources</div>
+        <a href="#docs">Documentation</a>
+        <a href="#research">Research</a>
+        <a href="#changelog">Changelog</a>
+        <a href="#">Operator Catalog</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Community</div>
+        <a href="#">GitHub</a>
+        <a href="#">Discord</a>
+        <a href="#">Issues</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Navora v0.8.3</span>
+      <span>Algorithm Evolution Engine</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ── SCROLL REVEAL ── */
+(function() {
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+})();
+
+/* ── NAV ACTIVE LINK ── */
+(function() {
+  const secs = document.querySelectorAll('section[id]');
+  const links = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let cur = '';
+    secs.forEach(s => { if (scrollY >= s.offsetTop - 100) cur = s.id; });
+    links.forEach(l => l.classList.toggle('active', l.getAttribute('href').replace('#','') === cur));
+  });
+})();
+
+/* ── HOW IT WORKS STEPS ── */
+(function() {
+  const stepData = [
+    {
+      title: 'Seed Initialization',
+      body: 'Navora starts from an <strong>initial candidate solution</strong> — either provided by the user or generated from a template. This candidate is the raw material. It doesn\'t need to be good; it just needs to be executable so the arena can score it.',
+      code: `<span class="cmt">// Initialize with a seed candidate</span>
+<span class="kw">const</span> nv = <span class="fn">navora.init</span>({
+  <span class="str">seed</span>: candidateAlgorithm,
+  <span class="str">spec</span>: taskSpecification,
+  <span class="str">arena</span>: scoringArena
+});
+
+<span class="cmt">// Seed evaluated immediately</span>
+nv.<span class="fn">baseline</span>(); <span class="cmt">// → 0.4123</span>`
+    },
+    {
+      title: 'Candidate Generation',
+      body: 'Operators are applied to the current candidate pool to <strong>produce variations</strong>. Each operator is a structured transformation. mutate_params adjusts numeric values. swap_branch exchanges conditional branches. The operator schedule is determined by the current strategy.',
+      code: `<span class="cmt">// Operators applied per strategy</span>
+<span class="kw">const</span> vars = nv.<span class="fn">generate</span>({
+  <span class="str">operators</span>: [<span class="str">'mutate_params'</span>, <span class="str">'swap_branch'</span>],
+  <span class="str">count</span>: beamWidth,
+  <span class="str">lookahead</span>: <span class="num">3</span>
+});`
+    },
+    {
+      title: 'Arena Evaluation',
+      body: 'Every candidate is evaluated inside the <strong>scoring arena</strong> — a controlled environment that measures fitness against the target problem. The result is a numeric fitness score that determines survival.',
+      code: `<span class="kw">for</span> (<span class="kw">const</span> c <span class="kw">of</span> vars) {
+  c.fitness = arena.<span class="fn">evaluate</span>(c, {
+    <span class="str">cases</span>: testSuite,
+    <span class="str">metrics</span>: [<span class="str">'correctness'</span>, <span class="str">'perf'</span>]
+  });
+}`
+    },
+    {
+      title: 'Selection & Beam Adaptation',
+      body: 'The weakest candidates are discarded. The strongest survive. <strong>Adaptive beam search</strong> widens the beam when progress is steady and narrows it when the landscape is sparse or deceptive.',
+      code: `<span class="kw">const</span> survivors = nv.<span class="fn">select</span>({
+  <span class="str">policy</span>: <span class="str">'adaptive'</span>,
+  <span class="str">minBeam</span>: <span class="num">3</span>,
+  <span class="str">maxBeam</span>: <span class="num">12</span>,
+  <span class="str">signal</span>: <span class="str">'progress_gradient'</span>
+});`
+    },
+    {
+      title: 'Learning & Telemetry',
+      body: 'After selection, Navora <strong>updates operator telemetry</strong>. Which operators produced the strongest candidates? Tracked <strong>per context</strong>, not globally. Patterns are persisted for future runs.',
+      code: `nv.<span class="fn">learn</span>({
+  <span class="str">track</span>: [<span class="str">'delta'</span>, <span class="str">'hit_rate'</span>, <span class="str">'context'</span>],
+  <span class="str">persist</span>: <span class="kw">true</span>,
+  <span class="str">context</span>: currentTaskType
+});`
+    },
+    {
+      title: 'CounterForge Attack',
+      body: 'Once a champion emerges, <strong>CounterForge tries to break it</strong>. It generates adversarial test cases — inputs designed to exploit weak points. Boundary conditions, distribution shifts, pathological inputs.',
+      code: `<span class="kw">const</span> attacks = cf.<span class="fn">attack</span>(champion, {
+  <span class="str">strategy</span>: <span class="str">'targeted'</span>,
+  <span class="str">budget</span>: <span class="num">50</span>,
+  <span class="str">focus</span>: <span class="str">'boundary_conditions'</span>
+});`
+    },
+    {
+      title: 'Repair & Output',
+      body: 'If CounterForge finds a weakness, the <strong>repair engine</strong> attempts to patch it. Repair is surgical — it fixes the failure while preserving existing fitness. The regression guard ensures no silent breaks.',
+      code: `<span class="kw">const</span> hardened = cf.<span class="fn">repair</span>(
+  champion, weaknesses, {
+  <span class="str">regressionGuard</span>: <span class="kw">true</span>,
+  <span class="str">maxAttempts</span>: <span class="num">5</span>
+});
+
+nv.<span class="fn">emit</span>(hardened); <span class="cmt">// → 0.8291</span>`
+    }
+  ];
+
+  const steps = document.querySelectorAll('#how-steps .how-step');
+  const detail = document.getElementById('how-detail');
+
+  function renderStep(i) {
+    const d = stepData[i];
+    detail.innerHTML = `<div class="how-detail-title">${d.title}</div><div class="how-detail-body">${d.body}</div><div class="how-detail-code">${d.code}</div>`;
+  }
+
+  steps.forEach(step => {
+    step.addEventListener('click', () => {
+      steps.forEach(s => s.classList.remove('active'));
+      step.classList.add('active');
+      renderStep(parseInt(step.dataset.step));
+    });
+  });
+  renderStep(0);
+})();
+
+/* ── CAPABILITY TABS ── */
+(function() {
+  const tabs = document.querySelectorAll('#cap-tabs .cap-tab');
+  const panels = document.querySelectorAll('.cap-panel');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      panels.forEach(p => p.classList.remove('active'));
+      tab.classList.add('active');
+      document.getElementById('panel-' + tab.dataset.tab).classList.add('active');
+    });
+  });
+})();
+
+/* ── COUNTERFORGE ANIMATION ── */
+(function() {
+  const stages = [0,1,2,3,4].map(i => document.getElementById('cf-s'+i));
+  let visible = false;
+  const obs = new IntersectionObserver(e => { visible = e[0].isIntersecting; }, { threshold: 0.25 });
+  obs.observe(document.getElementById('cf-diagram'));
+
+  function cycle() {
+    if (!visible) { setTimeout(cycle, 800); return; }
+    stages.forEach((s, i) => setTimeout(() => s.classList.add('lit'), i * 500));
+    setTimeout(() => {
+      stages.forEach(s => s.classList.remove('lit'));
+      stages[0].classList.add('lit');
+    }, stages.length * 500 + 1800);
+    setTimeout(cycle, stages.length * 500 + 3200);
+  }
+  setTimeout(cycle, 1500);
+})();
+
+/* ── TELEMETRY GAUGE ── */
+(function() {
+  const fill = document.getElementById('gauge-fill');
+  const val = document.getElementById('gauge-val');
+  const target = 0.81;
+  const circ = 2 * Math.PI * 60;
+  let done = false;
+
+  const obs = new IntersectionObserver(e => {
+    if (e[0].isIntersecting && !done) {
+      done = true;
+      fill.style.strokeDashoffset = circ * (1 - target);
+      let start = null;
+      function tick(ts) {
+        if (!start) start = ts;
+        const p = Math.min((ts - start) / 2200, 1);
+        val.textContent = ((1 - Math.pow(1 - p, 3)) * target).toFixed(2);
+        if (p < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    }
+  }, { threshold: 0.3 });
+  obs.observe(fill.closest('.tele-dashboard'));
+})();
+
+/* ── DOCS SIDEBAR ── */
+(function() {
+  const docsData = {
+    init: {
+      title: 'navora.init()',
+      code: `<span class="cmt">/**
+ * Initialize a new Navora instance.
+ * Seed candidate evaluated immediately.
+ */</span>
+<span class="kw">const</span> nv = <span class="fn">navora.init</span>({
+  <span class="cmt">// Required</span>
+  <span class="str">seed</span>: myAlgorithm,
+  <span class="str">spec</span>: {
+    <span class="str">type</span>: <span class="str">'sorting'</span>,
+    <span class="str">objective</span>: <span class="str">'minimize_comparisons'</span>
+  },
+  <span class="str">arena</span>: {
+    <span class="str">cases</span>: testSuite,
+    <span class="str">metrics</span>: [<span class="str">'correctness'</span>, <span class="str">'perf'</span>],
+    <span class="str">adversarial</span>: <span class="kw">true</span>
+  },
+
+  <span class="cmt">// Optional</span>
+  <span class="str">beam</span>: { <span class="str">policy</span>: <span class="str">'adaptive'</span>, <span class="str">min</span>: <span class="num">3</span>, <span class="str">max</span>: <span class="num">12</span> },
+  <span class="str">lookahead</span>: { <span class="str">depth</span>: <span class="num">3</span> },
+  <span class="str">memory</span>: { <span class="str">persist</span>: <span class="kw">true</span> },
+  <span class="str">counterforge</span>: { <span class="str">enabled</span>: <span class="kw">true</span> }
+});`
+    },
+    run: {
+      title: 'navora.run()',
+      code: `<span class="cmt">/**
+ * Execute the evolution loop.
+ * CounterForge activates automatically.
+ */</span>
+<span class="kw">const</span> result = <span class="kw">await</span> nv.<span class="fn">run</span>({
+  <span class="str">maxRounds</span>: <span class="num">30</span>,
+  <span class="str">targetFitness</span>: <span class="num">0.90</span>,
+  <span class="str">onRound</span>: (r) => {
+    console.<span class="fn">log</span>(<span class="str">\`Round \${r.num}: f=\${r.best}\`</span>);
+  }
+});
+
+<span class="cmt">// result.champion → hardened candidate</span>
+<span class="cmt">// result.report   → full run report</span>
+<span class="cmt">// result.memory   → learned patterns</span>`
+    },
+    spec: {
+      title: 'TaskSpec',
+      code: `<span class="kw">interface</span> <span class="type">TaskSpec</span> {
+  <span class="str">type</span>: <span class="type">string</span>;
+  <span class="str">constraints</span>: {
+    <span class="str">timeLimit</span>: <span class="type">number</span>;
+    <span class="str">memoryLimit</span>: <span class="type">number</span>;
+    <span class="str">inputSize</span>: <span class="type">string</span>;
+  };
+  <span class="str">objective</span>: <span class="type">string</span>;
+  <span class="str">context</span>: <span class="type">string</span>;
+}`
+    },
+    arena: {
+      title: 'ArenaConfig',
+      code: `<span class="kw">interface</span> <span class="type">ArenaConfig</span> {
+  <span class="str">cases</span>: <span class="type">TestCase</span>[];
+  <span class="str">metrics</span>: <span class="type">string</span>[];
+  <span class="str">adversarial</span>: <span class="type">boolean</span>;
+  <span class="str">scoring</span>: {
+    <span class="str">weights</span>: <span class="type">Record</span>&lt;<span class="type">string</span>, <span class="type">number</span>&gt;;
+    <span class="str">penalty</span>: <span class="type">number</span>;
+  };
+  <span class="str">timeout</span>: <span class="type">number</span>;
+}`
+    },
+    beam: {
+      title: 'BeamPolicy',
+      code: `<span class="kw">interface</span> <span class="type">BeamPolicy</span> {
+  <span class="str">policy</span>: <span class="str">'fixed'</span> | <span class="str">'adaptive'</span>;
+  <span class="str">width</span>: <span class="type">number</span>;
+  <span class="str">min</span>: <span class="type">number</span>;
+  <span class="str">max</span>: <span class="type">number</span>;
+  <span class="str">signal</span>: <span class="type">string</span>;
+  <span class="str">warmupRounds</span>: <span class="type">number</span>;
+}`
+    },
+    champion: {
+      title: 'Champion',
+      code: `<span class="kw">interface</span> <span class="type">Champion</span> {
+  <span class="str">algorithm</span>: <span class="type">Executable</span>;
+  <span class="str">fitness</span>: <span class="type">number</span>;
+  <span class="str">lineage</span>: <span class="type">string</span>[];
+  <span class="str">cfStatus</span>: {
+    <span class="str">attacks</span>: <span class="type">number</span>;
+    <span class="str">resolved</span>: <span class="type">number</span>;
+    <span class="str">remaining</span>: <span class="type">number</span>;
+  };
+  <span class="str">regressionScore</span>: <span class="type">number</span>;
+}`
+    },
+    report: {
+      title: 'RunReport',
+      code: `<span class="kw">interface</span> <span class="type">RunReport</span> {
+  <span class="str">rounds</span>: <span class="type">RoundData</span>[];
+  <span class="str">totalCandidates</span>: <span class="type">number</span>;
+  <span class="str">totalTime</span>: <span class="type">number</span>;
+  <span class="str">operatorTelemetry</span>: <span class="type">Record</span>&lt;<span class="type">string</span>, <span class="type">OpStats</span>&gt;;
+  <span class="str">memorySnapshot</span>: <span class="type">MemoryStore</span>;
+  <span class="str">beamHistory</span>: <span class="type">number</span>[];
+  <span class="str">fitnessTrace</span>: <span class="type">number</span>[];
+}`
+    }
+  };
+
+  const links = document.querySelectorAll('.docs-sidebar-link');
+  const content = document.getElementById('docs-content');
+
+  function renderDoc(key) {
+    const d = docsData[key];
+    content.innerHTML = `
+      <div class="docs-content-header">
+        <div class="docs-content-title">${d.title}</div>
+        <div class="docs-content-actions"><button class="docs-action-btn" onclick="copyDocs()"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy</button></div>
+      </div>
+      <div class="docs-code">${d.code}</div>
+    `;
+  }
+
+  links.forEach(link => {
+    link.addEventListener('click', () => {
+      links.forEach(l => l.classList.remove('active'));
+      link.classList.add('active');
+      renderDoc(link.dataset.doc);
+    });
+  });
+  renderDoc('init');
+
+  window.copyDocs = function() {
+    const text = content.querySelector('.docs-code').textContent;
+    navigator.clipboard.writeText(text).catch(() => {});
+    const btn = content.querySelector('.docs-action-btn');
+    const orig = btn.innerHTML;
+    btn.innerHTML = '<svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Copied';
+    setTimeout(() => btn.innerHTML = orig, 1200);
+  };
+})();
+
+/* ── ARCHITECTURE LAYER TOGGLE ── */
+(function() {
+  document.querySelectorAll('.arch-layer-header').forEach(header => {
+    header.addEventListener('click', () => {
+      const layer = header.parentElement;
+      layer.classList.toggle('expanded');
+      header.querySelector('.arch-layer-tag').textContent = layer.classList.contains('expanded') ? 'Open' : 'Closed';
+    });
+  });
+})();
+</script>
+</body>
+</html>

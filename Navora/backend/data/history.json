@@ -1,0 +1,4740 @@
+[
+  {
+    "suite": "smoke",
+    "results": [
+      {
+        "name": "arithmetic_bridge",
+        "champion": 42,
+        "score": 0,
+        "path": [
+          "plus_five+plus_five",
+          "dbl+dbl",
+          "dec+dec"
+        ],
+        "evaluations": 75,
+        "passed": true
+      },
+      {
+        "name": "string_repair",
+        "champion": "forge",
+        "score": 5,
+        "path": [
+          "set_2_r+set_0_f",
+          "set_3_g+set_1_o",
+          "set_4_e"
+        ],
+        "evaluations": 41,
+        "passed": true
+      }
+    ],
+    "passed": true,
+    "total": 2,
+    "elapsed_seconds": 0.005,
+    "timestamp": "2026-05-24T20:41:37.026Z"
+  },
+  {
+    "suite": "fast",
+    "results": [
+      {
+        "name": "arithmetic_bridge",
+        "champion": 42,
+        "score": 0,
+        "path": [
+          "plus_five+plus_five",
+          "dbl+dbl",
+          "dec+dec"
+        ],
+        "evaluations": 75,
+        "passed": true
+      },
+      {
+        "name": "string_repair",
+        "champion": "forge",
+        "score": 5,
+        "path": [
+          "set_2_r+set_0_f",
+          "set_3_g+set_1_o",
+          "set_4_e"
+        ],
+        "evaluations": 41,
+        "passed": true
+      },
+      {
+        "name": "duplicate_pressure",
+        "champion": 16,
+        "score": 0,
+        "path": [
+          "plus1_c+dbl_b",
+          "dbl_b+dbl_b"
+        ],
+        "evaluations": 14,
+        "passed": true
+      },
+      {
+        "name": "cheap_validation_gate",
+        "champion": 20,
+        "score": 0,
+        "path": [
+          "inc+dbl",
+          "dbl+inc",
+          "inc+dbl"
+        ],
+        "evaluations": 31,
+        "passed": true
+      }
+    ],
+    "passed": true,
+    "total": 4,
+    "elapsed_seconds": 0.007,
+    "timestamp": "2026-05-24T20:41:39.342Z"
+  },
+  {
+    "suite": "strategic",
+    "results": [
+      {
+        "name": "arithmetic_bridge",
+        "champion": 42,
+        "score": 0,
+        "path": [
+          "plus_five+plus_five",
+          "dbl+dbl",
+          "dec+dec"
+        ],
+        "evaluations": 75,
+        "passed": true
+      },
+      {
+        "name": "string_repair",
+        "champion": "forge",
+        "score": 5,
+        "path": [
+          "set_2_r+set_0_f",
+          "set_3_g+set_1_o",
+          "set_4_e"
+        ],
+        "evaluations": 41,
+        "passed": true
+      },
+      {
+        "name": "duplicate_pressure",
+        "champion": 16,
+        "score": 0,
+        "path": [
+          "plus1_c+dbl_b",
+          "dbl_b+dbl_b"
+        ],
+        "evaluations": 14,
+        "passed": true
+      },
+      {
+        "name": "cheap_validation_gate",
+        "champion": 20,
+        "score": 0,
+        "path": [
+          "inc+dbl",
+          "dbl+inc",
+          "inc+dbl"
+        ],
+        "evaluations": 31,
+        "passed": true
+      },
+      {
+        "name": "temporary_regression_bridge",
+        "champion": [
+          "done",
+          50
+        ],
+        "score": 0,
+        "path": [
+          "setup",
+          "finish_if_setup"
+        ],
+        "evaluations": 12,
+        "passed": true
+      },
+      {
+        "name": "macro_mining_pressure",
+        "champion": 128,
+        "score": 0,
+        "path": [
+          "plus_three+dbl",
+          "dbl+dbl",
+          "dbl+dbl"
+        ],
+        "evaluations": 82,
+        "passed": true
+      }
+    ],
+    "passed": true,
+    "total": 6,
+    "elapsed_seconds": 0.01,
+    "timestamp": "2026-05-24T20:41:41.804Z"
+  },
+  {
+    "suite": "memory",
+    "results": [
+      {
+        "name": "arithmetic_bridge",
+        "champion": 42,
+        "score": 0,
+        "path": [
+          "plus_five+plus_five",
+          "dbl+dbl",
+          "dec+dec"
+        ],
+        "evaluations": 75,
+        "passed": true
+      },
+      {
+        "name": "string_repair",
+        "champion": "forge",
+        "score": 5,
+        "path": [
+          "set_2_r+set_0_f",
+          "set_3_g+set_1_o",
+          "set_4_e"
+        ],
+        "evaluations": 41,
+        "passed": true
+      },
+      {
+        "name": "duplicate_pressure",
+        "champion": 16,
+        "score": 0,
+        "path": [
+          "plus1_c+dbl_b",
+          "dbl_b+dbl_b"
+        ],
+        "evaluations": 14,
+        "passed": true
+      },
+      {
+        "name": "cheap_validation_gate",
+        "champion": 20,
+        "score": 0,
+        "path": [
+          "inc+dbl",
+          "dbl+inc",
+          "inc+dbl"
+        ],
+        "evaluations": 31,
+        "passed": true
+      },
+      {
+        "name": "temporary_regression_bridge",
+        "champion": [
+          "done",
+          50
+        ],
+        "score": 0,
+        "path": [
+          "setup",
+          "finish_if_setup"
+        ],
+        "evaluations": 12,
+        "passed": true
+      },
+      {
+        "name": "macro_mining_pressure",
+        "champion": 128,
+        "score": 0,
+        "path": [
+          "plus_three+dbl",
+          "dbl+dbl",
+          "dbl+dbl"
+        ],
+        "evaluations": 82,
+        "passed": true
+      },
+      {
+        "name": "persistent_macro_reuse",
+        "champion": [
+          "done",
+          10
+        ],
+        "score": 100,
+        "path": [
+          "unlock+finish"
+        ],
+        "evaluations": 5,
+        "passed": true
+      }
+    ],
+    "passed": true,
+    "total": 7,
+    "elapsed_seconds": 0.014,
+    "timestamp": "2026-05-24T20:41:45.425Z"
+  },
+  {
+    "suite": "counterforge",
+    "results": [
+      {
+        "name": "arithmetic_bridge",
+        "champion": 42,
+        "score": 0,
+        "path": [
+          "plus_five+plus_five",
+          "dbl+dbl",
+          "dec+dec"
+        ],
+        "evaluations": 75,
+        "passed": true
+      },
+      {
+        "name": "string_repair",
+        "champion": "forge",
+        "score": 5,
+        "path": [
+          "set_2_r+set_0_f",
+          "set_3_g+set_1_o",
+          "set_4_e"
+        ],
+        "evaluations": 41,
+        "passed": true
+      },
+      {
+        "name": "duplicate_pressure",
+        "champion": 16,
+        "score": 0,
+        "path": [
+          "plus1_c+dbl_b",
+          "dbl_b+dbl_b"
+        ],
+        "evaluations": 14,
+        "passed": true
+      },
+      {
+        "name": "cheap_validation_gate",
+        "champion": 20,
+        "score": 0,
+        "path": [
+          "inc+dbl",
+          "dbl+inc",
+          "inc+dbl"
+        ],
+        "evaluations": 31,
+        "passed": true
+      },
+      {
+        "name": "temporary_regression_bridge",
+        "champion": [
+          "done",
+          50
+        ],
+        "score": 0,
+        "path": [
+          "setup",
+          "finish_if_setup"
+        ],
+        "evaluations": 12,
+        "passed": true
+      },
+      {
+        "name": "macro_mining_pressure",
+        "champion": 128,
+        "score": 0,
+        "path": [
+          "plus_three+dbl",
+          "dbl+dbl",
+          "dbl+dbl"
+        ],
+        "evaluations": 82,
+        "passed": true
+      },
+      {
+        "name": "persistent_macro_reuse",
+        "champion": [
+          "done",
+          10
+        ],
+        "score": 100,
+        "path": [
+          "unlock+finish"
+        ],
+        "evaluations": 5,
+        "passed": true
+      },
+      {
+        "name": "counterforge_abs_repair",
+        "champion": [
+          "abs",
+          1
+        ],
+        "score": 0,
+        "path": [
+          "enable_abs"
+        ],
+        "evaluations": 8,
+        "passed": true
+      }
+    ],
+    "passed": true,
+    "total": 8,
+    "elapsed_seconds": 0.013,
+    "timestamp": "2026-05-24T20:41:47.651Z"
+  },
+  {
+    "suite": "sandbox",
+    "results": [
+      {
+        "name": "arithmetic_bridge",
+        "champion": 42,
+        "score": 0,
+        "path": [
+          "plus_five+plus_five",
+          "dbl+dbl",
+          "dec+dec"
+        ],
+        "evaluations": 75,
+        "passed": true
+      },
+      {
+        "name": "string_repair",
+        "champion": "forge",
+        "score": 5,
+        "path": [
+          "set_2_r+set_0_f",
+          "set_3_g+set_1_o",
+          "set_4_e"
+        ],
+        "evaluations": 41,
+        "passed": true
+      },
+      {
+        "name": "duplicate_pressure",
+        "champion": 16,
+        "score": 0,
+        "path": [
+          "plus1_c+dbl_b",
+          "dbl_b+dbl_b"
+        ],
+        "evaluations": 14,
+        "passed": true
+      },
+      {
+        "name": "cheap_validation_gate",
+        "champion": 20,
+        "score": 0,
+        "path": [
+          "inc+dbl",
+          "dbl+inc",
+          "inc+dbl"
+        ],
+        "evaluations": 31,
+        "passed": true
+      },
+      {
+        "name": "temporary_regression_bridge",
+        "champion": [
+          "done",
+          50
+        ],
+        "score": 0,
+        "path": [
+          "setup",
+          "finish_if_setup"
+        ],
+        "evaluations": 12,
+        "passed": true
+      },
+      {
+        "name": "macro_mining_pressure",
+        "champion": 128,
+        "score": 0,
+        "path": [
+          "plus_three+dbl",
+          "dbl+dbl",
+          "dbl+dbl"
+        ],
+        "evaluations": 82,
+        "passed": true
+      },
+      {
+        "name": "persistent_macro_reuse",
+        "champion": [
+          "done",
+          10
+        ],
+        "score": 100,
+        "path": [
+          "unlock+finish"
+        ],
+        "evaluations": 5,
+        "passed": true
+      },
+      {
+        "name": "counterforge_abs_repair",
+        "champion": [
+          "abs",
+          1
+        ],
+        "score": 0,
+        "path": [
+          "enable_abs"
+        ],
+        "evaluations": 8,
+        "passed": true
+      },
+      {
+        "name": "sandbox_containment",
+        "champion": "good",
+        "score": 10,
+        "path": [
+          "good"
+        ],
+        "evaluations": 6,
+        "passed": true
+      }
+    ],
+    "passed": true,
+    "total": 9,
+    "elapsed_seconds": 0.167,
+    "timestamp": "2026-05-24T20:41:49.240Z"
+  },
+  {
+    "suite": "fast",
+    "results": [
+      {
+        "name": "arithmetic_bridge",
+        "champion": 42,
+        "score": 0,
+        "path": [
+          "plus_five+plus_five",
+          "dbl+dbl",
+          "dec+dec"
+        ],
+        "evaluations": 75,
+        "passed": true
+      },
+      {
+        "name": "string_repair",
+        "champion": "forge",
+        "score": 5,
+        "path": [
+          "set_2_r+set_0_f",
+          "set_3_g+set_1_o",
+          "set_4_e"
+        ],
+        "evaluations": 41,
+        "passed": true
+      },
+      {
+        "name": "duplicate_pressure",
+        "champion": 16,
+        "score": 0,
+        "path": [
+          "plus1_c+dbl_b",
+          "dbl_b+dbl_b"
+        ],
+        "evaluations": 14,
+        "passed": true
+      },
+      {
+        "name": "cheap_validation_gate",
+        "champion": 20,
+        "score": 0,
+        "path": [
+          "inc+dbl",
+          "dbl+inc",
+          "inc+dbl"
+        ],
+        "evaluations": 31,
+        "passed": true
+      }
+    ],
+    "passed": true,
+    "total": 4,
+    "elapsed_seconds": 0.007,
+    "timestamp": "2026-05-24T20:42:03.134Z"
+  },
+  {
+    "suite": "fast",
+    "results": [
+      {
+        "name": "arithmetic_bridge",
+        "champion": 42,
+        "score": 0,
+        "path": [
+          "plus_five+plus_five",
+          "dbl+dbl",
+          "dec+dec"
+        ],
+        "evaluations": 75,
+        "passed": true
+      },
+      {
+        "name": "string_repair",
+        "champion": "forge",
+        "score": 5,
+        "path": [
+          "set_2_r+set_0_f",
+          "set_3_g+set_1_o",
+          "set_4_e"
+        ],
+        "evaluations": 41,
+        "passed": true
+      },
+      {
+        "name": "duplicate_pressure",
+        "champion": 16,
+        "score": 0,
+        "path": [
+          "plus1_c+dbl_b",
+          "dbl_b+dbl_b"
+        ],
+        "evaluations": 14,
+        "passed": true
+      },
+      {
+        "name": "cheap_validation_gate",
+        "champion": 20,
+        "score": 0,
+        "path": [
+          "inc+dbl",
+          "dbl+inc",
+          "inc+dbl"
+        ],
+        "evaluations": 31,
+        "passed": true
+      }
+    ],
+    "passed": true,
+    "total": 4,
+    "elapsed_seconds": 0.006,
+    "timestamp": "2026-05-24T20:42:03.911Z"
+  },
+  {
+    "champion": 42,
+    "champion_score": 0,
+    "path": [
+      "plus_five+plus_five",
+      "dbl+dbl",
+      "dec+dec"
+    ],
+    "path_str": "plus_five+plus_five → dbl+dbl → dec+dec",
+    "evaluations": 75,
+    "eval_seconds": 0.0005352489970391616,
+    "cache_hits": 41,
+    "cache_misses": 75,
+    "duplicates_pruned": 224,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 287,
+    "expanded_children": 115,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 7,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": -30,
+        "scalar": 30,
+        "path": [
+          "plus_five+dbl"
+        ],
+        "beam_width": 8,
+        "evaluations": 11,
+        "learned_macros": []
+      },
+      {
+        "depth": 2,
+        "score": -2,
+        "scalar": 2,
+        "path": [
+          "plus_five+plus_five",
+          "dbl+dbl"
+        ],
+        "beam_width": 8,
+        "evaluations": 35,
+        "learned_macros": [
+          "dbl+dbl",
+          "dbl+inc",
+          "dbl+plus_five",
+          "inc+dbl",
+          "inc+inc",
+          "plus_five+dbl",
+          "plus_five+dec",
+          "plus_five+inc",
+          "plus_five+plus_five"
+        ]
+      },
+      {
+        "depth": 3,
+        "score": 0,
+        "scalar": 0,
+        "path": [
+          "plus_five+plus_five",
+          "dbl+dbl",
+          "dec+dec"
+        ],
+        "beam_width": 8,
+        "evaluations": 75,
+        "learned_macros": [
+          "dbl+dbl",
+          "dbl+inc",
+          "dbl+plus_five",
+          "dec+dec",
+          "inc+dbl",
+          "inc+inc",
+          "plus_five+dbl",
+          "plus_five+dec",
+          "plus_five+inc",
+          "plus_five+plus_five"
+        ]
+      }
+    ],
+    "operator_stats": {
+      "dbl": {
+        "tries": 54,
+        "successes": 26,
+        "failures": 28,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -19.703703703703702,
+        "best_gain": 29,
+        "success_rate": 0.48148148148148145
+      },
+      "dec": {
+        "tries": 36,
+        "successes": 12,
+        "failures": 24,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -6,
+        "best_gain": 11,
+        "success_rate": 0.3333333333333333
+      },
+      "half_floor": {
+        "tries": 33,
+        "successes": 1,
+        "failures": 32,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -9.303030303030303,
+        "best_gain": 2,
+        "success_rate": 0.030303030303030304
+      },
+      "inc": {
+        "tries": 34,
+        "successes": 17,
+        "failures": 17,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -4.264705882352941,
+        "best_gain": 14,
+        "success_rate": 0.5
+      },
+      "plus_five": {
+        "tries": 48,
+        "successes": 28,
+        "failures": 20,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.4791666666666665,
+        "best_gain": 22,
+        "success_rate": 0.5833333333333334
+      }
+    },
+    "macro_stats": {
+      "dbl+dbl": {
+        "tries": 7,
+        "successes": 4,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -37.285714285714285,
+        "best_gain": 29,
+        "success_rate": 0.5714285714285714
+      },
+      "dbl+dec": {
+        "tries": 5,
+        "successes": 2,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -17.6,
+        "best_gain": 11,
+        "success_rate": 0.4
+      },
+      "dbl+half_floor": {
+        "tries": 2,
+        "successes": 0,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "dbl+inc": {
+        "tries": 5,
+        "successes": 2,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -18.4,
+        "best_gain": 13,
+        "success_rate": 0.4
+      },
+      "dbl+plus_five": {
+        "tries": 6,
+        "successes": 3,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -13.333333333333334,
+        "best_gain": 17,
+        "success_rate": 0.5
+      },
+      "dec+dbl": {
+        "tries": 5,
+        "successes": 2,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -17.6,
+        "best_gain": 9,
+        "success_rate": 0.4
+      },
+      "dec+dec": {
+        "tries": 4,
+        "successes": 1,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -1,
+        "best_gain": 2,
+        "success_rate": 0.25
+      },
+      "dec+half_floor": {
+        "tries": 2,
+        "successes": 0,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -13,
+        "best_gain": -7,
+        "success_rate": 0
+      },
+      "half_floor+dec": {
+        "tries": 3,
+        "successes": 0,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -4.333333333333333,
+        "best_gain": -2,
+        "success_rate": 0
+      },
+      "half_floor+half_floor": {
+        "tries": 5,
+        "successes": 0,
+        "failures": 5,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -15,
+        "best_gain": -6,
+        "success_rate": 0
+      },
+      "half_floor+inc": {
+        "tries": 3,
+        "successes": 0,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -11,
+        "best_gain": -5,
+        "success_rate": 0
+      },
+      "half_floor+plus_five": {
+        "tries": 2,
+        "successes": 0,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -10,
+        "best_gain": -7,
+        "success_rate": 0
+      },
+      "inc+dbl": {
+        "tries": 5,
+        "successes": 3,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -7.6,
+        "best_gain": 14,
+        "success_rate": 0.6
+      },
+      "inc+dec": {
+        "tries": 2,
+        "successes": 0,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc+half_floor": {
+        "tries": 3,
+        "successes": 0,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.3333333333333335,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc+inc": {
+        "tries": 3,
+        "successes": 2,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.6666666666666666,
+        "best_gain": 2,
+        "success_rate": 0.6666666666666666
+      },
+      "plus_five+dbl": {
+        "tries": 7,
+        "successes": 4,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -9.571428571428571,
+        "best_gain": 22,
+        "success_rate": 0.5714285714285714
+      },
+      "plus_five+dec": {
+        "tries": 6,
+        "successes": 4,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 1.3333333333333333,
+        "best_gain": 4,
+        "success_rate": 0.6666666666666666
+      },
+      "plus_five+half_floor": {
+        "tries": 4,
+        "successes": 1,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -7,
+        "best_gain": 2,
+        "success_rate": 0.25
+      },
+      "plus_five+inc": {
+        "tries": 5,
+        "successes": 4,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 3.6,
+        "best_gain": 6,
+        "success_rate": 0.8
+      },
+      "plus_five+plus_five": {
+        "tries": 6,
+        "successes": 4,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 3.3333333333333335,
+        "best_gain": 10,
+        "success_rate": 0.6666666666666666
+      }
+    },
+    "learned_macros": {
+      "dbl+dbl": [
+        "dbl",
+        "dbl"
+      ],
+      "dbl+inc": [
+        "dbl",
+        "inc"
+      ],
+      "dbl+plus_five": [
+        "dbl",
+        "plus_five"
+      ],
+      "dec+dec": [
+        "dec",
+        "dec"
+      ],
+      "inc+dbl": [
+        "inc",
+        "dbl"
+      ],
+      "inc+inc": [
+        "inc",
+        "inc"
+      ],
+      "plus_five+dbl": [
+        "plus_five",
+        "dbl"
+      ],
+      "plus_five+dec": [
+        "plus_five",
+        "dec"
+      ],
+      "plus_five+inc": [
+        "plus_five",
+        "inc"
+      ],
+      "plus_five+plus_five": [
+        "plus_five",
+        "plus_five"
+      ]
+    },
+    "counterforge_enabled": true,
+    "counterforge_rounds": 1,
+    "counter_cases_found": 0,
+    "counter_cases_added": 0,
+    "counter_cases_shrunk": 0,
+    "counter_repair_attempts": 0,
+    "counter_repairs": 0,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "int:0": 12
+    },
+    "strategic_events": [
+      "promoted macro plus_five+dbl mean_gain=16.5 success_rate=1.000",
+      "promoted macro plus_five+plus_five mean_gain=10 success_rate=1.000",
+      "promoted macro plus_five+inc mean_gain=6 success_rate=1.000",
+      "promoted macro plus_five+dec mean_gain=4 success_rate=1.000",
+      "promoted macro inc+dbl mean_gain=8.5 success_rate=1.000",
+      "promoted macro dbl+dbl mean_gain=22.5 success_rate=1.000",
+      "promoted macro dbl+plus_five mean_gain=14.5 success_rate=1.000",
+      "promoted macro dbl+inc mean_gain=10.5 success_rate=1.000",
+      "promoted macro inc+inc mean_gain=2 success_rate=1.000",
+      "promoted macro dec+dec mean_gain=0 success_rate=0.500"
+    ],
+    "reached_target": true,
+    "elapsed_seconds": 0.003,
+    "task": "arithmetic",
+    "timestamp": "2026-05-24T20:42:37.837Z"
+  },
+  {
+    "champion": 42,
+    "champion_score": 0,
+    "path": [
+      "plus_five+plus_five",
+      "dbl+dbl",
+      "dec+dec"
+    ],
+    "path_str": "plus_five+plus_five → dbl+dbl → dec+dec",
+    "evaluations": 75,
+    "eval_seconds": 0.0005547479813685641,
+    "cache_hits": 41,
+    "cache_misses": 75,
+    "duplicates_pruned": 224,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 287,
+    "expanded_children": 115,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 7,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": -30,
+        "scalar": 30,
+        "path": [
+          "plus_five+dbl"
+        ],
+        "beam_width": 8,
+        "evaluations": 11,
+        "learned_macros": []
+      },
+      {
+        "depth": 2,
+        "score": -2,
+        "scalar": 2,
+        "path": [
+          "plus_five+plus_five",
+          "dbl+dbl"
+        ],
+        "beam_width": 8,
+        "evaluations": 35,
+        "learned_macros": [
+          "dbl+dbl",
+          "dbl+inc",
+          "dbl+plus_five",
+          "inc+dbl",
+          "inc+inc",
+          "plus_five+dbl",
+          "plus_five+dec",
+          "plus_five+inc",
+          "plus_five+plus_five"
+        ]
+      },
+      {
+        "depth": 3,
+        "score": 0,
+        "scalar": 0,
+        "path": [
+          "plus_five+plus_five",
+          "dbl+dbl",
+          "dec+dec"
+        ],
+        "beam_width": 8,
+        "evaluations": 75,
+        "learned_macros": [
+          "dbl+dbl",
+          "dbl+inc",
+          "dbl+plus_five",
+          "dec+dec",
+          "inc+dbl",
+          "inc+inc",
+          "plus_five+dbl",
+          "plus_five+dec",
+          "plus_five+inc",
+          "plus_five+plus_five"
+        ]
+      }
+    ],
+    "operator_stats": {
+      "dbl": {
+        "tries": 54,
+        "successes": 26,
+        "failures": 28,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -19.703703703703702,
+        "best_gain": 29,
+        "success_rate": 0.48148148148148145
+      },
+      "dec": {
+        "tries": 36,
+        "successes": 12,
+        "failures": 24,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -6,
+        "best_gain": 11,
+        "success_rate": 0.3333333333333333
+      },
+      "half_floor": {
+        "tries": 33,
+        "successes": 1,
+        "failures": 32,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -9.303030303030303,
+        "best_gain": 2,
+        "success_rate": 0.030303030303030304
+      },
+      "inc": {
+        "tries": 34,
+        "successes": 17,
+        "failures": 17,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -4.264705882352941,
+        "best_gain": 14,
+        "success_rate": 0.5
+      },
+      "plus_five": {
+        "tries": 48,
+        "successes": 28,
+        "failures": 20,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.4791666666666665,
+        "best_gain": 22,
+        "success_rate": 0.5833333333333334
+      }
+    },
+    "macro_stats": {
+      "dbl+dbl": {
+        "tries": 7,
+        "successes": 4,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -37.285714285714285,
+        "best_gain": 29,
+        "success_rate": 0.5714285714285714
+      },
+      "dbl+dec": {
+        "tries": 5,
+        "successes": 2,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -17.6,
+        "best_gain": 11,
+        "success_rate": 0.4
+      },
+      "dbl+half_floor": {
+        "tries": 2,
+        "successes": 0,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "dbl+inc": {
+        "tries": 5,
+        "successes": 2,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -18.4,
+        "best_gain": 13,
+        "success_rate": 0.4
+      },
+      "dbl+plus_five": {
+        "tries": 6,
+        "successes": 3,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -13.333333333333334,
+        "best_gain": 17,
+        "success_rate": 0.5
+      },
+      "dec+dbl": {
+        "tries": 5,
+        "successes": 2,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -17.6,
+        "best_gain": 9,
+        "success_rate": 0.4
+      },
+      "dec+dec": {
+        "tries": 4,
+        "successes": 1,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -1,
+        "best_gain": 2,
+        "success_rate": 0.25
+      },
+      "dec+half_floor": {
+        "tries": 2,
+        "successes": 0,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -13,
+        "best_gain": -7,
+        "success_rate": 0
+      },
+      "half_floor+dec": {
+        "tries": 3,
+        "successes": 0,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -4.333333333333333,
+        "best_gain": -2,
+        "success_rate": 0
+      },
+      "half_floor+half_floor": {
+        "tries": 5,
+        "successes": 0,
+        "failures": 5,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -15,
+        "best_gain": -6,
+        "success_rate": 0
+      },
+      "half_floor+inc": {
+        "tries": 3,
+        "successes": 0,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -11,
+        "best_gain": -5,
+        "success_rate": 0
+      },
+      "half_floor+plus_five": {
+        "tries": 2,
+        "successes": 0,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -10,
+        "best_gain": -7,
+        "success_rate": 0
+      },
+      "inc+dbl": {
+        "tries": 5,
+        "successes": 3,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -7.6,
+        "best_gain": 14,
+        "success_rate": 0.6
+      },
+      "inc+dec": {
+        "tries": 2,
+        "successes": 0,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc+half_floor": {
+        "tries": 3,
+        "successes": 0,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.3333333333333335,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc+inc": {
+        "tries": 3,
+        "successes": 2,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.6666666666666666,
+        "best_gain": 2,
+        "success_rate": 0.6666666666666666
+      },
+      "plus_five+dbl": {
+        "tries": 7,
+        "successes": 4,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -9.571428571428571,
+        "best_gain": 22,
+        "success_rate": 0.5714285714285714
+      },
+      "plus_five+dec": {
+        "tries": 6,
+        "successes": 4,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 1.3333333333333333,
+        "best_gain": 4,
+        "success_rate": 0.6666666666666666
+      },
+      "plus_five+half_floor": {
+        "tries": 4,
+        "successes": 1,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -7,
+        "best_gain": 2,
+        "success_rate": 0.25
+      },
+      "plus_five+inc": {
+        "tries": 5,
+        "successes": 4,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 3.6,
+        "best_gain": 6,
+        "success_rate": 0.8
+      },
+      "plus_five+plus_five": {
+        "tries": 6,
+        "successes": 4,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 3.3333333333333335,
+        "best_gain": 10,
+        "success_rate": 0.6666666666666666
+      }
+    },
+    "learned_macros": {
+      "dbl+dbl": [
+        "dbl",
+        "dbl"
+      ],
+      "dbl+inc": [
+        "dbl",
+        "inc"
+      ],
+      "dbl+plus_five": [
+        "dbl",
+        "plus_five"
+      ],
+      "dec+dec": [
+        "dec",
+        "dec"
+      ],
+      "inc+dbl": [
+        "inc",
+        "dbl"
+      ],
+      "inc+inc": [
+        "inc",
+        "inc"
+      ],
+      "plus_five+dbl": [
+        "plus_five",
+        "dbl"
+      ],
+      "plus_five+dec": [
+        "plus_five",
+        "dec"
+      ],
+      "plus_five+inc": [
+        "plus_five",
+        "inc"
+      ],
+      "plus_five+plus_five": [
+        "plus_five",
+        "plus_five"
+      ]
+    },
+    "counterforge_enabled": true,
+    "counterforge_rounds": 1,
+    "counter_cases_found": 0,
+    "counter_cases_added": 0,
+    "counter_cases_shrunk": 0,
+    "counter_repair_attempts": 0,
+    "counter_repairs": 0,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "int:0": 12
+    },
+    "strategic_events": [
+      "promoted macro plus_five+dbl mean_gain=16.5 success_rate=1.000",
+      "promoted macro plus_five+plus_five mean_gain=10 success_rate=1.000",
+      "promoted macro plus_five+inc mean_gain=6 success_rate=1.000",
+      "promoted macro plus_five+dec mean_gain=4 success_rate=1.000",
+      "promoted macro inc+dbl mean_gain=8.5 success_rate=1.000",
+      "promoted macro dbl+dbl mean_gain=22.5 success_rate=1.000",
+      "promoted macro dbl+plus_five mean_gain=14.5 success_rate=1.000",
+      "promoted macro dbl+inc mean_gain=10.5 success_rate=1.000",
+      "promoted macro inc+inc mean_gain=2 success_rate=1.000",
+      "promoted macro dec+dec mean_gain=0 success_rate=0.500"
+    ],
+    "reached_target": true,
+    "elapsed_seconds": 0.003,
+    "task": "arithmetic",
+    "timestamp": "2026-05-24T20:48:14.591Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00010013900464400649,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0.001,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:24.674Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00009532799595035613,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:36.248Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00009776301158126444,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:36.461Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00010402400221209973,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:36.668Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.0000977930030785501,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:37.039Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00012729700392810628,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0.001,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:37.212Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00009728299482958391,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:37.404Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00009365600999444723,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:37.605Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00009727199358167127,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:37.784Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00009443598537473008,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:38.165Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00009744198905536905,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0.001,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:38.380Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00009945499914465472,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:38.566Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00009961598698282614,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:38.748Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00010246200690744445,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:38.928Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00011891299800481647,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0.001,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:39.103Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00009689100261311978,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:39.283Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00009790199692361057,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:39.464Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00009688100544735789,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:39.630Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00009476599370827898,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:40.139Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00009922699973685667,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:40.333Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00009572899580234662,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:45.910Z"
+  },
+  {
+    "champion": [
+      "abs",
+      1
+    ],
+    "champion_score": 0,
+    "path": [
+      "enable_abs"
+    ],
+    "path_str": "enable_abs",
+    "evaluations": 8,
+    "eval_seconds": 0.00009566798689775169,
+    "cache_hits": 2,
+    "cache_misses": 8,
+    "duplicates_pruned": 14,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 0,
+    "expanded_children": 8,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 2,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": 0,
+        "scalar": 0,
+        "path": [],
+        "beam_width": 8,
+        "evaluations": 3,
+        "learned_macros": []
+      }
+    ],
+    "operator_stats": {
+      "dec_scale": {
+        "tries": 0,
+        "successes": 0,
+        "failures": 0,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": null,
+        "success_rate": 0
+      },
+      "enable_abs": {
+        "tries": 2,
+        "successes": 1,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.2,
+        "best_gain": 0.4,
+        "success_rate": 0.5
+      },
+      "identity": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc_scale": {
+        "tries": 4,
+        "successes": 0,
+        "failures": 4,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.5,
+        "best_gain": -2.4,
+        "success_rate": 0
+      },
+      "noop": {
+        "tries": 1,
+        "successes": 0,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      }
+    },
+    "macro_stats": {},
+    "learned_macros": {},
+    "counterforge_enabled": true,
+    "counterforge_rounds": 2,
+    "counter_cases_found": 4,
+    "counter_cases_added": 1,
+    "counter_cases_shrunk": 3,
+    "counter_repair_attempts": 1,
+    "counter_repairs": 1,
+    "counter_resisted_rounds": 1,
+    "counter_events": [
+      "counterforge enabled",
+      "round 1: found=4 added=1",
+      "round 1: repaired scalar 0.4 -> -0 via ['enable_abs']",
+      "round 1: repaired to target",
+      "round 2: no counter-cases found"
+    ],
+    "pareto_frontier_buckets": {
+      "tuple:0": 6
+    },
+    "strategic_events": [],
+    "reached_target": true,
+    "elapsed_seconds": 0,
+    "task": "counterforge",
+    "timestamp": "2026-05-24T20:48:49.859Z"
+  },
+  {
+    "champion": 42,
+    "champion_score": 0,
+    "path": [
+      "plus_five+plus_five",
+      "dbl+dbl",
+      "dec+dec"
+    ],
+    "path_str": "plus_five+plus_five → dbl+dbl → dec+dec",
+    "evaluations": 75,
+    "eval_seconds": 0.0005242179977358319,
+    "cache_hits": 41,
+    "cache_misses": 75,
+    "duplicates_pruned": 224,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 287,
+    "expanded_children": 115,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 7,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": -30,
+        "scalar": 30,
+        "path": [
+          "plus_five+dbl"
+        ],
+        "beam_width": 8,
+        "evaluations": 11,
+        "learned_macros": []
+      },
+      {
+        "depth": 2,
+        "score": -2,
+        "scalar": 2,
+        "path": [
+          "plus_five+plus_five",
+          "dbl+dbl"
+        ],
+        "beam_width": 8,
+        "evaluations": 35,
+        "learned_macros": [
+          "dbl+dbl",
+          "dbl+inc",
+          "dbl+plus_five",
+          "inc+dbl",
+          "inc+inc",
+          "plus_five+dbl",
+          "plus_five+dec",
+          "plus_five+inc",
+          "plus_five+plus_five"
+        ]
+      },
+      {
+        "depth": 3,
+        "score": 0,
+        "scalar": 0,
+        "path": [
+          "plus_five+plus_five",
+          "dbl+dbl",
+          "dec+dec"
+        ],
+        "beam_width": 8,
+        "evaluations": 75,
+        "learned_macros": [
+          "dbl+dbl",
+          "dbl+inc",
+          "dbl+plus_five",
+          "dec+dec",
+          "inc+dbl",
+          "inc+inc",
+          "plus_five+dbl",
+          "plus_five+dec",
+          "plus_five+inc",
+          "plus_five+plus_five"
+        ]
+      }
+    ],
+    "operator_stats": {
+      "dbl": {
+        "tries": 54,
+        "successes": 26,
+        "failures": 28,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -19.703703703703702,
+        "best_gain": 29,
+        "success_rate": 0.48148148148148145
+      },
+      "dec": {
+        "tries": 36,
+        "successes": 12,
+        "failures": 24,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -6,
+        "best_gain": 11,
+        "success_rate": 0.3333333333333333
+      },
+      "half_floor": {
+        "tries": 33,
+        "successes": 1,
+        "failures": 32,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -9.303030303030303,
+        "best_gain": 2,
+        "success_rate": 0.030303030303030304
+      },
+      "inc": {
+        "tries": 34,
+        "successes": 17,
+        "failures": 17,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -4.264705882352941,
+        "best_gain": 14,
+        "success_rate": 0.5
+      },
+      "plus_five": {
+        "tries": 48,
+        "successes": 28,
+        "failures": 20,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.4791666666666665,
+        "best_gain": 22,
+        "success_rate": 0.5833333333333334
+      }
+    },
+    "macro_stats": {
+      "dbl+dbl": {
+        "tries": 7,
+        "successes": 4,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -37.285714285714285,
+        "best_gain": 29,
+        "success_rate": 0.5714285714285714
+      },
+      "dbl+dec": {
+        "tries": 5,
+        "successes": 2,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -17.6,
+        "best_gain": 11,
+        "success_rate": 0.4
+      },
+      "dbl+half_floor": {
+        "tries": 2,
+        "successes": 0,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "dbl+inc": {
+        "tries": 5,
+        "successes": 2,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -18.4,
+        "best_gain": 13,
+        "success_rate": 0.4
+      },
+      "dbl+plus_five": {
+        "tries": 6,
+        "successes": 3,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -13.333333333333334,
+        "best_gain": 17,
+        "success_rate": 0.5
+      },
+      "dec+dbl": {
+        "tries": 5,
+        "successes": 2,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -17.6,
+        "best_gain": 9,
+        "success_rate": 0.4
+      },
+      "dec+dec": {
+        "tries": 4,
+        "successes": 1,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -1,
+        "best_gain": 2,
+        "success_rate": 0.25
+      },
+      "dec+half_floor": {
+        "tries": 2,
+        "successes": 0,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -13,
+        "best_gain": -7,
+        "success_rate": 0
+      },
+      "half_floor+dec": {
+        "tries": 3,
+        "successes": 0,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -4.333333333333333,
+        "best_gain": -2,
+        "success_rate": 0
+      },
+      "half_floor+half_floor": {
+        "tries": 5,
+        "successes": 0,
+        "failures": 5,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -15,
+        "best_gain": -6,
+        "success_rate": 0
+      },
+      "half_floor+inc": {
+        "tries": 3,
+        "successes": 0,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -11,
+        "best_gain": -5,
+        "success_rate": 0
+      },
+      "half_floor+plus_five": {
+        "tries": 2,
+        "successes": 0,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -10,
+        "best_gain": -7,
+        "success_rate": 0
+      },
+      "inc+dbl": {
+        "tries": 5,
+        "successes": 3,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -7.6,
+        "best_gain": 14,
+        "success_rate": 0.6
+      },
+      "inc+dec": {
+        "tries": 2,
+        "successes": 0,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc+half_floor": {
+        "tries": 3,
+        "successes": 0,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.3333333333333335,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc+inc": {
+        "tries": 3,
+        "successes": 2,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.6666666666666666,
+        "best_gain": 2,
+        "success_rate": 0.6666666666666666
+      },
+      "plus_five+dbl": {
+        "tries": 7,
+        "successes": 4,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -9.571428571428571,
+        "best_gain": 22,
+        "success_rate": 0.5714285714285714
+      },
+      "plus_five+dec": {
+        "tries": 6,
+        "successes": 4,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 1.3333333333333333,
+        "best_gain": 4,
+        "success_rate": 0.6666666666666666
+      },
+      "plus_five+half_floor": {
+        "tries": 4,
+        "successes": 1,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -7,
+        "best_gain": 2,
+        "success_rate": 0.25
+      },
+      "plus_five+inc": {
+        "tries": 5,
+        "successes": 4,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 3.6,
+        "best_gain": 6,
+        "success_rate": 0.8
+      },
+      "plus_five+plus_five": {
+        "tries": 6,
+        "successes": 4,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 3.3333333333333335,
+        "best_gain": 10,
+        "success_rate": 0.6666666666666666
+      }
+    },
+    "learned_macros": {
+      "dbl+dbl": [
+        "dbl",
+        "dbl"
+      ],
+      "dbl+inc": [
+        "dbl",
+        "inc"
+      ],
+      "dbl+plus_five": [
+        "dbl",
+        "plus_five"
+      ],
+      "dec+dec": [
+        "dec",
+        "dec"
+      ],
+      "inc+dbl": [
+        "inc",
+        "dbl"
+      ],
+      "inc+inc": [
+        "inc",
+        "inc"
+      ],
+      "plus_five+dbl": [
+        "plus_five",
+        "dbl"
+      ],
+      "plus_five+dec": [
+        "plus_five",
+        "dec"
+      ],
+      "plus_five+inc": [
+        "plus_five",
+        "inc"
+      ],
+      "plus_five+plus_five": [
+        "plus_five",
+        "plus_five"
+      ]
+    },
+    "counterforge_enabled": false,
+    "counterforge_rounds": 0,
+    "counter_cases_found": 0,
+    "counter_cases_added": 0,
+    "counter_cases_shrunk": 0,
+    "counter_repair_attempts": 0,
+    "counter_repairs": 0,
+    "counter_resisted_rounds": 0,
+    "counter_events": [],
+    "pareto_frontier_buckets": {
+      "int:0": 12
+    },
+    "strategic_events": [
+      "promoted macro plus_five+dbl mean_gain=16.5 success_rate=1.000",
+      "promoted macro plus_five+plus_five mean_gain=10 success_rate=1.000",
+      "promoted macro plus_five+inc mean_gain=6 success_rate=1.000",
+      "promoted macro plus_five+dec mean_gain=4 success_rate=1.000",
+      "promoted macro inc+dbl mean_gain=8.5 success_rate=1.000",
+      "promoted macro dbl+dbl mean_gain=22.5 success_rate=1.000",
+      "promoted macro dbl+plus_five mean_gain=14.5 success_rate=1.000",
+      "promoted macro dbl+inc mean_gain=10.5 success_rate=1.000",
+      "promoted macro inc+inc mean_gain=2 success_rate=1.000",
+      "promoted macro dec+dec mean_gain=0 success_rate=0.500"
+    ],
+    "reached_target": true,
+    "elapsed_seconds": 0.003,
+    "task": "arithmetic",
+    "timestamp": "2026-05-25T06:48:38.734Z"
+  },
+  {
+    "champion": 42,
+    "champion_score": 0,
+    "path": [
+      "plus_five+plus_five",
+      "dbl+dbl",
+      "dec+dec"
+    ],
+    "path_str": "plus_five+plus_five → dbl+dbl → dec+dec",
+    "evaluations": 75,
+    "eval_seconds": 0.0005394110121414997,
+    "cache_hits": 41,
+    "cache_misses": 75,
+    "duplicates_pruned": 224,
+    "invalid_pruned": 0,
+    "batch_duplicates_collapsed": 0,
+    "cheap_invalid_pruned": 0,
+    "exceptions": 0,
+    "macro_children": 287,
+    "expanded_children": 115,
+    "adaptive_beam_events": 0,
+    "pareto_frontier_count": 7,
+    "depth_best": [
+      {
+        "depth": 1,
+        "score": -30,
+        "scalar": 30,
+        "path": [
+          "plus_five+dbl"
+        ],
+        "beam_width": 8,
+        "evaluations": 11,
+        "learned_macros": []
+      },
+      {
+        "depth": 2,
+        "score": -2,
+        "scalar": 2,
+        "path": [
+          "plus_five+plus_five",
+          "dbl+dbl"
+        ],
+        "beam_width": 8,
+        "evaluations": 35,
+        "learned_macros": [
+          "dbl+dbl",
+          "dbl+inc",
+          "dbl+plus_five",
+          "inc+dbl",
+          "inc+inc",
+          "plus_five+dbl",
+          "plus_five+dec",
+          "plus_five+inc",
+          "plus_five+plus_five"
+        ]
+      },
+      {
+        "depth": 3,
+        "score": 0,
+        "scalar": 0,
+        "path": [
+          "plus_five+plus_five",
+          "dbl+dbl",
+          "dec+dec"
+        ],
+        "beam_width": 8,
+        "evaluations": 75,
+        "learned_macros": [
+          "dbl+dbl",
+          "dbl+inc",
+          "dbl+plus_five",
+          "dec+dec",
+          "inc+dbl",
+          "inc+inc",
+          "plus_five+dbl",
+          "plus_five+dec",
+          "plus_five+inc",
+          "plus_five+plus_five"
+        ]
+      }
+    ],
+    "operator_stats": {
+      "dbl": {
+        "tries": 54,
+        "successes": 26,
+        "failures": 28,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -19.703703703703702,
+        "best_gain": 29,
+        "success_rate": 0.48148148148148145
+      },
+      "dec": {
+        "tries": 36,
+        "successes": 12,
+        "failures": 24,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -6,
+        "best_gain": 11,
+        "success_rate": 0.3333333333333333
+      },
+      "half_floor": {
+        "tries": 33,
+        "successes": 1,
+        "failures": 32,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -9.303030303030303,
+        "best_gain": 2,
+        "success_rate": 0.030303030303030304
+      },
+      "inc": {
+        "tries": 34,
+        "successes": 17,
+        "failures": 17,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -4.264705882352941,
+        "best_gain": 14,
+        "success_rate": 0.5
+      },
+      "plus_five": {
+        "tries": 48,
+        "successes": 28,
+        "failures": 20,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.4791666666666665,
+        "best_gain": 22,
+        "success_rate": 0.5833333333333334
+      }
+    },
+    "macro_stats": {
+      "dbl+dbl": {
+        "tries": 7,
+        "successes": 4,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -37.285714285714285,
+        "best_gain": 29,
+        "success_rate": 0.5714285714285714
+      },
+      "dbl+dec": {
+        "tries": 5,
+        "successes": 2,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -17.6,
+        "best_gain": 11,
+        "success_rate": 0.4
+      },
+      "dbl+half_floor": {
+        "tries": 2,
+        "successes": 0,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "dbl+inc": {
+        "tries": 5,
+        "successes": 2,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -18.4,
+        "best_gain": 13,
+        "success_rate": 0.4
+      },
+      "dbl+plus_five": {
+        "tries": 6,
+        "successes": 3,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -13.333333333333334,
+        "best_gain": 17,
+        "success_rate": 0.5
+      },
+      "dec+dbl": {
+        "tries": 5,
+        "successes": 2,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -17.6,
+        "best_gain": 9,
+        "success_rate": 0.4
+      },
+      "dec+dec": {
+        "tries": 4,
+        "successes": 1,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -1,
+        "best_gain": 2,
+        "success_rate": 0.25
+      },
+      "dec+half_floor": {
+        "tries": 2,
+        "successes": 0,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -13,
+        "best_gain": -7,
+        "success_rate": 0
+      },
+      "half_floor+dec": {
+        "tries": 3,
+        "successes": 0,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -4.333333333333333,
+        "best_gain": -2,
+        "success_rate": 0
+      },
+      "half_floor+half_floor": {
+        "tries": 5,
+        "successes": 0,
+        "failures": 5,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -15,
+        "best_gain": -6,
+        "success_rate": 0
+      },
+      "half_floor+inc": {
+        "tries": 3,
+        "successes": 0,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -11,
+        "best_gain": -5,
+        "success_rate": 0
+      },
+      "half_floor+plus_five": {
+        "tries": 2,
+        "successes": 0,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -10,
+        "best_gain": -7,
+        "success_rate": 0
+      },
+      "inc+dbl": {
+        "tries": 5,
+        "successes": 3,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -7.6,
+        "best_gain": 14,
+        "success_rate": 0.6
+      },
+      "inc+dec": {
+        "tries": 2,
+        "successes": 0,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc+half_floor": {
+        "tries": 3,
+        "successes": 0,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -2.3333333333333335,
+        "best_gain": 0,
+        "success_rate": 0
+      },
+      "inc+inc": {
+        "tries": 3,
+        "successes": 2,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 0.6666666666666666,
+        "best_gain": 2,
+        "success_rate": 0.6666666666666666
+      },
+      "plus_five+dbl": {
+        "tries": 7,
+        "successes": 4,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -9.571428571428571,
+        "best_gain": 22,
+        "success_rate": 0.5714285714285714
+      },
+      "plus_five+dec": {
+        "tries": 6,
+        "successes": 4,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 1.3333333333333333,
+        "best_gain": 4,
+        "success_rate": 0.6666666666666666
+      },
+      "plus_five+half_floor": {
+        "tries": 4,
+        "successes": 1,
+        "failures": 3,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": -7,
+        "best_gain": 2,
+        "success_rate": 0.25
+      },
+      "plus_five+inc": {
+        "tries": 5,
+        "successes": 4,
+        "failures": 1,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 3.6,
+        "best_gain": 6,
+        "success_rate": 0.8
+      },
+      "plus_five+plus_five": {
+        "tries": 6,
+        "successes": 4,
+        "failures": 2,
+        "invalids": 0,
+        "exceptions": 0,
+        "mean_gain": 3.3333333333333335,
+        "best_gain": 10,
+        "success_rate": 0.6666666666666666
+      }
+    },
+    "learned_macros": {
+      "dbl+dbl": [
+        "dbl",
+        "dbl"
+      ],
+      "dbl+inc": [
+        "dbl",
+        "inc"
+      ],
+      "dbl+plus_five": [
+        "dbl",
+        "plus_five"
+      ],
+      "dec+dec": [
+        "dec",
+        "dec"
+      ],
+      "inc+dbl": [
+        "inc",
+        "dbl"
+      ],
+      "inc+inc": [
+        "inc",
+        "inc"
+      ],
+      "plus_five+dbl": [
+        "plus_five",
+        "dbl"
+      ],
+      "plus_five+dec": [
+        "plus_five",
+        "dec"
+      ],
+      "plus_five+inc": [
+        "plus_five",
+        "inc"
+      ],
+      "plus_five+plus_five": [
+        "plus_five",
+        "plus_five"
+      ]
+    },
+    "counterforge_enabled": false,
+    "counterforge_rounds": 0,
+    "counter_cases_found": 0,
+    "counter_cases_added": 0,
+    "counter_cases_shrunk": 0,
+    "counter_repair_attempts": 0,
+    "counter_repairs": 0,
+    "counter_resisted_rounds": 0,
+    "counter_events": [],
+    "pareto_frontier_buckets": {
+      "int:0": 12
+    },
+    "strategic_events": [
+      "promoted macro plus_five+dbl mean_gain=16.5 success_rate=1.000",
+      "promoted macro plus_five+plus_five mean_gain=10 success_rate=1.000",
+      "promoted macro plus_five+inc mean_gain=6 success_rate=1.000",
+      "promoted macro plus_five+dec mean_gain=4 success_rate=1.000",
+      "promoted macro inc+dbl mean_gain=8.5 success_rate=1.000",
+      "promoted macro dbl+dbl mean_gain=22.5 success_rate=1.000",
+      "promoted macro dbl+plus_five mean_gain=14.5 success_rate=1.000",
+      "promoted macro dbl+inc mean_gain=10.5 success_rate=1.000",
+      "promoted macro inc+inc mean_gain=2 success_rate=1.000",
+      "promoted macro dec+dec mean_gain=0 success_rate=0.500"
+    ],
+    "reached_target": true,
+    "elapsed_seconds": 0.003,
+    "task": "arithmetic",
+    "timestamp": "2026-05-25T06:48:41.651Z"
+  }
+]
